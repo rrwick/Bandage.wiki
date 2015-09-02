@@ -19,6 +19,8 @@ Before you can do anything else in Bandage, you must load an assembly graph.  Do
 * [A _E. coli_ genome assembly from Velvet](http://rrwick.github.io/Bandage/samples/E_coli_LastGraph.zip)
 * [A small mouse transcriptome from Trinity](http://rrwick.github.io/Bandage/samples/Trinity.fasta.zip)
 
+Small graphs should load quickly, though it may take some time for very large assembly graphs to load.
+
 ### Draw the graph
 
 After the graph is loaded, you can click the 'Draw graph' button to draw the graph to the screen.  This step performs the graph layout, and the time it takes depends on the size and complexity of the graph.
