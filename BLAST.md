@@ -40,4 +40,14 @@ In the main Bandage window, there is a drop-down menu where you can select which
 * BLAST hits (solid): displays each BLAST hit using the colour of the corresponding query.  This mode is useful when displaying multiple queries on the graph at once.
 * BLAST hits (rainbow): displays each BLAST hit coloured by its position in its query.  This mode is useful when looking at a single query at a time.
 
+In the main Bandage window, you can tick the 'BLAST hits' box in the 'Node labels' section to label each BLAST hit with the name of its query.
+
 In the BLAST search window, there is a column in the queries table titled 'Show' which contains a tick box.  If you untick this box for a query, its hits will be hidden on the graph.  This allows you to only view a subset of the BLAST queries at a given time.
+
+##### Query paths
+
+Bandage attempts to find possible paths through the graph which represent a found query.  This is particularly useful when a single query (such as a gene) is split over multiple nodes.
+
+The number of BLAST query paths is visible in the 'Paths' column of the queries table in the BLAST search window.  If at least one path for a query is found, click in this table cell to open a new window showing details of each possible path.
+
+The criteria Bandage uses to determine query paths are configurable in the 'BLAST query paths' section of Bandage's settings.
