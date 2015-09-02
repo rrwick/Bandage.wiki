@@ -58,6 +58,9 @@ In the main Bandage window, there is a drop-down menu where you can select which
 </p>
 
 In the main Bandage window, you can tick the 'BLAST hits' box in the 'Node labels' section to label each BLAST hit with the name of its query.
+<p align="center">
+  <img src="http://rrwick.github.io/Bandage/images/wiki/blast_labels.png" alt="BLAST labels">
+</p>
 
 In the BLAST search window, there is a column in the queries table titled 'Show' which contains a tick box.  If you untick this box for a query, its hits will be hidden on the graph.  This allows you to only view a subset of the BLAST queries at a given time.
 
