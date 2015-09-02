@@ -1,4 +1,4 @@
-## Installation
+### Installation
 
 Go to either the [Bandage website](http://rrwick.github.io/Bandage/) or the [GitHub releases page](https://github.com/rrwick/Bandage/releases) to download pre-built binaries for Mac, Windows or Linux.  The Mac and Windows versions should come with all necessary libraries included.
 
@@ -6,41 +6,58 @@ The Linux version is available in two flavours: dynamically-linked, which does n
 
 It is also possible to build Bandage from source – the instructions are in the [Bandage readme](https://github.com/rrwick/Bandage/blob/master/README.md).
 
-## Load a graph
+
+### In-application help
+
+Many items in Bandage have a a help icon next to them: <img src="http://rrwick.github.io/Bandage/images/helptext.png" alt="help text icon" width="16" height="16">
+
+Click these icons to read a description of that part of Bandage.
+
+### Load a graph
 
 Before you can do anything else in Bandage, you must load an assembly graph.  Do this by choosing 'Load graph' from the 'File' menu.  If you need a graph to examine, a small sample graph is included in the Bandage binary zip files.  You can also download a couple of other graphs here:
 * [A _E. coli_ genome assembly from Velvet](http://rrwick.github.io/Bandage/samples/E_coli_LastGraph.zip)
 * [A small mouse transcriptome from Trinity](http://rrwick.github.io/Bandage/samples/Trinity.fasta.zip)
 
-## Draw the graph
+### Draw the graph
 
 After the graph is loaded, you can click the 'Draw graph' button to draw the graph to the screen.  This step performs the graph layout, and the time it takes depends on the size and complexity of the graph.
 
 For smaller graphs, such as a bacterial genome, drawing the entire graph is usually feasible.  However, for a larger graph, such as a metagenome or eukaryote assembly, it may be necessary to reduce the graph scope before drawing the graph.
 
-## Navigation
+### Controls
 
-There are multiple ways to control the graph view using the mouse and keyboard.
+Note that on a Mac, the Command key is used instead of the Ctrl key in the below instructions.
 
-Hold the Ctrl key (on Windows and Linux) or the Command key (on Mac) to use mouse controls:
-* zoom in/out using the mouse wheel,
-* pan by clicking and dragging,
-* rotate by right-click dragging.
+##### Selection
 
-Keyboard controls are available if the focus is in the graph view (by clicking in the graph part of the Bandage GUI):
-* pan using the arrow keys,
-* zoom using Ctrl+plus and Ctrl+minus (Command+plus and Command-minus on Mac).
+* Click on any node or edge to select it.
+* Holding Ctrl while clicking on nodes or edges adds them to the selection.
+* Click and drag to select large numbers of nodes and edges.
 
-## Select nodes
+##### Moving nodes
 
-Clicking on a node will select/deselect that node.  Holding the Ctrl key (Command on the Mac) will allow you to add to or subtract from a larger selection.  Click and drag in the visualisation to draw a selection rectangle for selecting many nodes at once.
+* Left click and drag on any node to move it. For short nodes, this will move the entire node. For long nodes, this will move the region of the node near the mouse cursor.
+* Right click and drag on any node to move it one piece at a time. This is useful for fine tuning the shape of a graph or for rotating short nodes.
+* Selected nodes are moved in their entirety when dragged. If multiple nodes are selected, they will all be moved together when dragged.
 
-## Move nodes
+##### Mouse navigation
 
-Clicking and dragging on a node will move it.  Large nodes will move in a flexible manner, where the part closer to the mouse moves more than distant parts.  If, however, you select a node before moving it, it will move in its entirety.  If multiple nodes are selected, they will all move together.  Right-click dragging (or control-click dragging on the Mac) will move a node one piece at a time – useful for fine control.
+* Ctrl+mouse wheel will zoom the view in to and out from the location of your mouse cursor.
+* Ctrl+click and drag with the left mouse button will pan the view.
+* Ctrl+click and drag with the right mouse button will rotate the view.
 
-## In-application help
+##### Keyboard navigation controls
 
-Many items in Bandage have a a help icon next to them: <img src="http://rrwick.github.io/Bandage/images/helptext.png" alt="help text icon" width="16" height="16">
+* It is first necessary to click in the viewport (or use tab until it is selected) so it will receive keyboard input.
+* Plus and minus keys will zoom in and out.
+* Arrow keys will pan the viewport horizontally and vertically.
+* Shift+plus and shift+minus will rotate the view clockwise and anti-clockwise.
 
-Click these icons to read a description of that part of Bandage.
+### Assembly tips
+
+The structure of the graph is highly dependant on the k-mer size used for assembly. Small k-mers result in shorter contigs but with lots of connections, while large k-mers can result in longer contigs but with fewer connections.
+
+If your graph consists of many separate disconnected subgraphs (i.e. there are many small groups of contigs that have no connections to the rest of the graph), then your k-mer size may be too large. Alternatively, if your graph is connected (i.e. all contigs are tied together in a single graph structure) but is very dense and tangled, then your k-mer size may be too small.
+
+When assembling 100 bp reads in Velvet, a k-mer of 51 would be a good starting point, and then adjust up or down as needed. SPAdes conducts assembly multiple times using different k-mers, so you can look at the FASTG files for each assembly (in folders named like K21, K33, etc.) to find the best graph for viewing in Bandage.
