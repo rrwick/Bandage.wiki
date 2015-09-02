@@ -1,6 +1,6 @@
 Bandage uses BLAST to search for sequences in the assembly graph, and it can then display the BLAST hits on the graph visualisation.  It can use both blastn (for nucleotide queries) and tblastn (for protein queries).
 
-### Prerequisites
+### BLAST installation
 
 Before you can use BLAST in Bandage, it must be installed on the same computer.  NCBI has BLAST installation instructions in the [BLAST Command Line Applications User Manual](http://www.ncbi.nlm.nih.gov/books/NBK279671/).  Alternatively, BLAST can be installed using a package manager, e.g.:
 * `brew install homebrew/science/blast` (using Homebrew on Mac)
