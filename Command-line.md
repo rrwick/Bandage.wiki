@@ -1,8 +1,8 @@
-### Running Bandage from the command line
-
 Bandage is run from the command line using this usage: `Bandage <command> [options]`
 
 Type `Bandage --help` to see general help and `Bandage <command> --help` to see help for that particular command. The `--helpall` option will show all possible Bandage settings that can be specified on the command line.
+
+### Operating systems
 
 ##### Linux
 
