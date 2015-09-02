@@ -6,7 +6,7 @@ Before you can use BLAST in Bandage, it must be installed on the same computer. 
 * `brew install homebrew/science/blast` (using Homebrew on Mac)
 * `sudo apt-get install ncbi-blast+` (using APT on Ubuntu)
 
-### Conducting a BLAST search in Bandage
+### BLAST search in Bandage
 
 After a graph is loaded, you may click the 'Create/view BLAST search' button to open the BLAST search window.
 
