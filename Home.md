@@ -1,11 +1,12 @@
 # <img src="http://rrwick.github.io/Bandage/images/logo.png" alt="Bandage" width="115" height="115" align="middle">Bandage
+<p align="center">
+  <img src="http://rrwick.github.io/Bandage/images/wiki/bandage_gui.png" alt="Bandage GUI">
+</p>
 
 ## What is Bandage?
 
 Bandage (a **B**ioinformatics **A**pplication for **N**avigating _**D**e novo_ **A**ssembly **G**raphs **E**asily), is a program that creates interactive visualisations of assembly graphs.  Sequence assembler programs (such as Velvet, SPAdes, Trinity and MEGAHIT) put smaller sequencing regions into larger assembled sequences by building an assembly graph, from which contigs are generated.  By granting easy access to these graphs, Bandage allows users to better understand, troubleshoot and improve their assemblies.
-<p align="center">
-  <img src="http://rrwick.github.io/Bandage/images/wiki/bandage_gui.png" alt="Bandage GUI">
-</p>
+
 ## Features
 
 * Load multiple assembly graph formats: LastGraph (Velvet), FASTG (SPAdes), Trinity.fasta and GFA.
