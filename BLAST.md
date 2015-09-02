@@ -1,5 +1,43 @@
+### Introduction
+
+Bandage uses BLAST to search for sequences in the assembly graph, and it can then display the BLAST hits on the graph visualisation.  It can use both `blastn` (for nucleotide queries) and `tblastn` (for protein queries).
+
 ### Prerequisites
+
+Before you can use BLAST in Bandage, it must be installed on the same computer.  NCBI has BLAST installation instructions in the [BLAST Command Line Applications User Manual](http://www.ncbi.nlm.nih.gov/books/NBK279671/).  Alternatively, BLAST can be installed using a package manager, e.g.:
+* `brew install homebrew/science/blast` (using Homebrew on Mac)
+* `sudo apt-get install ncbi-blast+` (using APT on Ubuntu)
 
 ### Conducting a BLAST search in Bandage
 
-### Viewing BLAST results
+After a graph is loaded, you may click the 'Create/view BLAST search' button to open the BLAST search window.
+
+##### Building a BLAST database
+
+The first step to conducting a BLAST search is building a BLAST database using all of the graph nodes.  Do this by clicking the 'Build BLAST database' button.  The amount of time this takes depends on the size of the graph.  The BLAST database files are stored in your operating system's temporary directory and will be deleted when Bandage is closed.
+
+##### Loading queries
+
+BLAST queries can be loaded from a FASTA file (which may contain multiple sequences) or pasted in manually.  Both nucleotide and protein queries can be used.  Each query is given a colour which can be changed by clicking on the colour's button.  A query's name can be changed by editing the 'Query name' cell in the table.
+
+Some information regarding the queries (hits, percent found and paths) are not available until after the BLAST search has been completed.
+
+##### Running a BLAST search
+
+Before a BLAST search is run, you may type in additional command line parameters to be used by `blastn` and/or `tblastn`.  For example, if you type `-evalue 0.001`, then the results will be filtered based on the hit e-value.  Refer to the [BLAST documentation](http://www.ncbi.nlm.nih.gov/books/NBK279675/) for a full list of available options.
+
+Click the 'Run BLAST search' button to actually conduct the search.  The amount of time this takes depends on the size of the graph and the number of BLAST queries.
+
+### Viewing and interpreting BLAST results
+
+##### Raw output
+
+After the BLAST search completes, the results will appear in the table at the bottom of the BLAST search window.  These are the results as outputted by the BLAST command line tools, and they can be sorted by various columns.
+
+##### On graph
+
+In the main Bandage window, there is a drop-down menu where you can select which query (or all queries) to display on the graph.  These can be highlighted in colour using two of Bandage's colour modes:
+* BLAST hits (solid): displays each BLAST hit using the colour of the corresponding query.  This mode is useful when displaying multiple queries on the graph at once.
+* BLAST hits (rainbow): displays each BLAST hit coloured by its position in its query.  This mode is useful when looking at a single query at a time.
+
+In the BLAST search window, there is a column in the queries table titled 'Show' which contains a tick box.  If you untick this box for a query, its hits will be hidden on the graph.  This allows you to only view a subset of the BLAST queries at a given time.
