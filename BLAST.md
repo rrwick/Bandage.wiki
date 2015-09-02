@@ -14,18 +14,26 @@ After a graph is loaded, you may click the 'Create/view BLAST search' button to 
 
 ##### Building a BLAST database
 
-The first step to conducting a BLAST search is building a BLAST database using all of the graph nodes.  Do this by clicking the 'Build BLAST database' button.  The amount of time this takes depends on the size of the graph.  The BLAST database files are stored in your operating system's temporary directory and will be deleted when Bandage is closed.
+The first step to conducting a BLAST search is building a BLAST database using all of the graph nodes.  Do this by clicking the 'Build BLAST database' button.
+<p align="center">
+  <img src="http://rrwick.github.io/Bandage/images/wiki/build_blast_database.png" alt="Build BLAST database">
+</p>
+The amount of time this takes depends on the size of the graph.  The BLAST database files are stored in your operating system's temporary directory and will be deleted when Bandage is closed.
 
 ##### Loading queries
 
 BLAST queries can be loaded from a FASTA file (which may contain multiple sequences) or pasted in manually.  Both nucleotide and protein queries can be used.  Each query is given a colour which can be changed by clicking on the colour's button.  A query's name can be changed by editing the 'Query name' cell in the table.
-
+<p align="center">
+  <img src="http://rrwick.github.io/Bandage/images/wiki/blast_queries.png" alt="BLAST queries">
+</p>
 Some information regarding the queries (hits, percent found and paths) are not available until after the BLAST search has been completed.
 
 ##### Running a BLAST search
 
 Before a BLAST search is run, you may type in additional command line parameters to be used by blastn and/or tblastn.  For example, if you type `-evalue 0.001`, then the results will be filtered based on the hit e-value.  Refer to the [BLAST documentation](http://www.ncbi.nlm.nih.gov/books/NBK279675/) for a full list of available options.
-
+<p align="center">
+  <img src="http://rrwick.github.io/Bandage/images/wiki/run_blast_search.png" alt="Run BLAST search">
+</p>
 Click the 'Run BLAST search' button to actually conduct the search.  The amount of time this takes depends on the size of the graph and the number of BLAST queries.
 
 ### Viewing and interpreting BLAST results
@@ -33,12 +41,21 @@ Click the 'Run BLAST search' button to actually conduct the search.  The amount 
 ##### Raw output
 
 After the BLAST search completes, the results will appear in the table at the bottom of the BLAST search window.  These are the results as outputted by the BLAST command line tools, and they can be sorted by various columns.
+<p align="center">
+  <img src="http://rrwick.github.io/Bandage/images/wiki/raw_blast_results.png" alt="Raw BLAST results">
+</p>
 
 ##### On graph
 
 In the main Bandage window, there is a drop-down menu where you can select which query (or all queries) to display on the graph.  These can be highlighted in colour using two of Bandage's colour modes:
 * BLAST hits (solid): displays each BLAST hit using the colour of the corresponding query.  This mode is useful when displaying multiple queries on the graph at once.
+<p align="center">
+  <img src="http://rrwick.github.io/Bandage/images/wiki/solid_blast.png" alt="BLAST hits (solid)">
+</p>
 * BLAST hits (rainbow): displays each BLAST hit coloured by its position in its query.  This mode is useful when looking at a single query at a time.
+<p align="center">
+  <img src="http://rrwick.github.io/Bandage/images/wiki/rainbow_blast.png" alt="BLAST hits (rainbow)">
+</p>
 
 In the main Bandage window, you can tick the 'BLAST hits' box in the 'Node labels' section to label each BLAST hit with the name of its query.
 
