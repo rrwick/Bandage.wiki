@@ -25,3 +25,5 @@ Bandage (a **B**ioinformatics **A**pplication for **N**avigating _**D**e novo_ *
 * Highlight and label specific sequences with integrated BLAST search.
 * Automatically identify nodes contiguous with a node of interest.
 * Call Bandage from the command line to specify settings, load graphs or generate images.
+
+## Next: [[Getting started|Getting started]]
