@@ -13,7 +13,11 @@ Many items in Bandage have a help icon next to them: <img src="http://rrwick.git
 
 ### Load a graph
 
-Before you can do anything else in Bandage, you must load an assembly graph.  Do this by choosing 'Load graph' from the 'File' menu.  If you need a graph to examine, a small sample graph is included in the Bandage binary zip files.  You can also download a couple of other graphs here:
+Before you can do anything else in Bandage, you must load an assembly graph.  Do this by choosing 'Load graph' from the 'File' menu.
+<p align="center">
+  <img src="http://rrwick.github.io/Bandage/images/wiki/load_graph.png" alt="Load graph">
+</p>
+If you need a graph to examine, a small sample graph is included in the Bandage binary zip files.  You can also download a couple of other graphs here:
 * [A _E. coli_ genome assembly from Velvet](http://rrwick.github.io/Bandage/samples/E_coli_LastGraph.zip)
 * [A small mouse transcriptome from Trinity](http://rrwick.github.io/Bandage/samples/Trinity.fasta.zip)
 
@@ -22,7 +26,9 @@ Small graphs should load quickly, though it may take some time for very large as
 ### Draw the graph
 
 After the graph is loaded, you can click the 'Draw graph' button to draw the graph to the screen.  This step performs the graph layout, and the time it takes depends on the size and complexity of the graph.
-
+<p align="center">
+  <img src="http://rrwick.github.io/Bandage/images/wiki/draw_graph.png" alt="Draw graph">
+</p>
 For smaller graphs, such as a bacterial genome, drawing the entire graph is usually feasible.  However, for a larger graph, such as a metagenome or eukaryote assembly, it may be necessary to reduce the graph scope before drawing the graph.
 
 ### Controls
@@ -34,10 +40,16 @@ Note that on a Mac, the Command key is used instead of the Ctrl key in the below
 * Click on any node or edge to select it.
 * Holding Ctrl while clicking on nodes or edges adds them to the selection.
 * Click and drag to select large numbers of nodes and edges.
+<p align="center">
+  <img src="http://rrwick.github.io/Bandage/images/wiki/selection.png" alt="Selection">
+</p>
 
 ##### Moving nodes
 
 * Left click and drag on any node to move it. For short nodes, this will move the entire node. For long nodes, this will move the region of the node near the mouse cursor.
+<p align="center">
+  <img src="http://rrwick.github.io/Bandage/images/wiki/moving_nodes.png" alt="Moving nodes">
+</p>
 * Right click and drag on any node to move it one piece at a time. This is useful for fine tuning the shape of a graph or for rotating short nodes.
 * Selected nodes are moved in their entirety when dragged. If multiple nodes are selected, they will all be moved together when dragged.
 
