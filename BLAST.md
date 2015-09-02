@@ -1,6 +1,6 @@
 ### Introduction
 
-Bandage uses BLAST to search for sequences in the assembly graph, and it can then display the BLAST hits on the graph visualisation.  It can use both `blastn` (for nucleotide queries) and `tblastn` (for protein queries).
+Bandage uses BLAST to search for sequences in the assembly graph, and it can then display the BLAST hits on the graph visualisation.  It can use both blastn (for nucleotide queries) and tblastn (for protein queries).
 
 ### Prerequisites
 
@@ -24,7 +24,7 @@ Some information regarding the queries (hits, percent found and paths) are not a
 
 ##### Running a BLAST search
 
-Before a BLAST search is run, you may type in additional command line parameters to be used by `blastn` and/or `tblastn`.  For example, if you type `-evalue 0.001`, then the results will be filtered based on the hit e-value.  Refer to the [BLAST documentation](http://www.ncbi.nlm.nih.gov/books/NBK279675/) for a full list of available options.
+Before a BLAST search is run, you may type in additional command line parameters to be used by blastn and/or tblastn.  For example, if you type `-evalue 0.001`, then the results will be filtered based on the hit e-value.  Refer to the [BLAST documentation](http://www.ncbi.nlm.nih.gov/books/NBK279675/) for a full list of available options.
 
 Click the 'Run BLAST search' button to actually conduct the search.  The amount of time this takes depends on the size of the graph and the number of BLAST queries.
 
