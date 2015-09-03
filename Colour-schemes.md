@@ -49,15 +49,15 @@ This colour scheme allows you to highlight nodes in the graph which are likely t
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/colour_by_contiguity.png" alt="Colour by contiguity">
 </p>
-To use this scheme, select one or more nodes and then click the 'Determine contiguity' button.  Nodes will then be coloured based on their contiguity.
-
-The default colours are:
+To use this scheme, select one or more nodes and then click the 'Determine contiguity' button.  Nodes will then be coloured based on their contiguity.  The colours are configurable in the 'Contiguity colour scheme' section of Bandage settings.  The defaults are:
 * Bright green = starting node
 * Dark green = contiguous node
 * Light green = possibly contiguous node
 * Grey = not contiguous node
 
-These colours are configurable in the 'Contiguity colour scheme' section of Bandage settings.
+For more information, see [[determining contiguity|Determining contiguity]].
+
+
 
 ### Custom colours
 
