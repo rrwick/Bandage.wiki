@@ -15,7 +15,10 @@ The 'Graph appearance' section of Bandage settings controls the appearance of gr
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/graph_appearance.gif" alt="Graph appearance iterations">
 </p>
-
+Antialiasing improves the quality of the image, but at a performance cost.
+<p align="center">
+  <img src="http://rrwick.github.io/Bandage/images/wiki/aa.gif" alt="Antialiasing">
+</p>
 ### Read depth and node width
 The 'Read depth and node width' section of Bandage settings controls the relationship between a node's read depth and its width.  Nodes with an average read depth will have the width specified by the 'Node width' setting in the main Bandage window.  Nodes with lower read depth will be narrower and nodes with higher read depth will be wider.
 
