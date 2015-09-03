@@ -11,6 +11,10 @@ The 'Graph layout iterations' setting controls how long Bandage spends positioni
 </p>
 
 ### Graph appearance
+The 'Graph appearance' section of Bandage settings controls the appearance of graph edges, node outlines and anti-aliasing.
+<p align="center">
+  <img src="http://rrwick.github.io/Bandage/images/wiki/graph_appearance.gif" alt="Graph appearance iterations">
+</p>
 
 ### Read depth and node width
 The 'Read depth and node width' section of Bandage settings controls the relationship between a node's read depth and its width.  Nodes with an average read depth will have the width specified by the 'Node width' setting in the main Bandage window.  Nodes with lower read depth will be narrower and nodes with higher read depth will be wider.
