@@ -1,5 +1,5 @@
 ### Graph layout
-The 'Graph layout' section of Bandage settings controls how the nodes are physically arranged for display.
+The 'Graph layout' section of Bandage settings controls how the nodes are physically arranged for display.  Note that you must redraw the graph (by clicking 'Draw graph' in the main Bandage window) to see the effect of changing these settings.
 
 Each displayed nodes is made up of one or more line segments.  The 'Base pairs per segment' setting controls how many line segments are used for each node.  High values make nodes shorter, and a very high value will result in all nodes being approximately the same size (one line segment).  Low values make nodes longer and result in a tighter relationship between the length of a node's sequence and the node's displayed length.  Bandage is set by default to automatically determine an appropriate value, but you can switch the setting to 'Manual' to specify an exact value.
 <p align="center">
