@@ -1,4 +1,14 @@
 ### Graph layout
+The 'Graph layout' section of Bandage settings controls how the nodes are physically arranged for display.
+
+Each displayed nodes is made up of one or more line segments.  The 'Base pairs per segment' setting controls how many line segments are used for each node.  High values make nodes shorter, and a very high value will result in all nodes being approximately the same size (one line segment).  Low values make nodes longer and result in a tighter relationship between the length of a node's sequence and the node's displayed length.
+<p align="center">
+  <img src="http://rrwick.github.io/Bandage/images/wiki/bp_per_segment.gif" alt="Base pairs per segment">
+</p>
+The 'Graph layout iterations' setting controls how long Bandage spends positioning the nodes.  A low value makes graph layout faster, but can result in messier layouts.  A high value makes graph layout slower, but can result in cleaner layouts.
+<p align="center">
+  <img src="http://rrwick.github.io/Bandage/images/wiki/layout_quality.gif" alt="Graph layout iterations">
+</p>
 
 ### Graph appearance
 
@@ -15,4 +25,3 @@ Control over the node label text is available in the 'Text appearance' section o
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/text.gif" alt="Text appearance">
 </p>
-
