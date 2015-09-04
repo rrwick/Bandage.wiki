@@ -35,3 +35,13 @@ An equivalent way to look at the concept of contiguity is to consider the possib
 ### Search depth
 
 To keep calculation times reasonable, Bandage limits the search depth it uses when performing contiguity determination.  This value (default of 15) can be adjusted in the 'Contiguity colour scheme' section of the Bandage settings.  Larger values can potentially find more distant contiguous nodes, at the cost of additional computation.
+
+### Example application: gene context in a metagenome
+
+One application for this functionality is to find the maximal amount of context (neighbouring sequence) for a gene in a metagenome.  Using Bandage you can search for the gene of interest using BLAST (see [[BLAST searches|BLAST searches]]) and use its node(s) as the starting nodes of a contiguity search.
+
+The resulting contiguous nodes are the nodes which are likely to have come from the same piece(s) of DNA as the gene of interest, and as such may be useful in determining the taxonomy of the species which contain that gene.
+
+### Node selection
+
+Under the 'Select' menu in Bandage, there is a submenu titled 'Select nodes based on contiguity'.  This allows you to quickly select all nodes with a particular contiguity status – useful if you wish to save all contiguous nodes to file in a complex graph.
