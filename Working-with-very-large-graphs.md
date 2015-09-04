@@ -5,6 +5,9 @@ Using Bandage to examine very large graphs, such as from a metagenome or eukaryo
 * The graphical performance of Bandage (zooming, panning, etc.) will be slow.
 
 As an example, I loaded a metagenome assembly with 1,154,476 nodes, 1,277,345 edges and 170,211,366 bases of sequence (those values are only for positive nodes, so they are actually double for the entire graph) using a Mid 2012 Macbook Pro (2.5 GHz Intel Core i5 Ivy Bridge, 16 GB of RAM).  Loading the graph took about 2.5 minutes and Bandage used about 1.8 GB of RAM before drawing it.  With the graph layout iterations setting at a minimum (see [[graph layout and appearance|Graph layout and appearance]]), it took 14.5 minutes to lay out the graph, and Bandage's RAM usage peaked at 12 GB.
+<p align="center">
+  <img src="http://rrwick.github.io/Bandage/images/wiki/large_graph_entire_reduced.jpg" alt="Large graph">
+</p>
 
 For these reasons, it is best to use a reduced [[graph scope|Graph scope]] with large graphs, such as 'Around nodes' or 'Around BLAST hits'.
 
