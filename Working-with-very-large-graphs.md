@@ -1,1 +1,14 @@
-To be written
+Using Bandage to examine very large graphs, such as from a metagenome or eukaryote assembly, presents challenges:
+* Bandage will use more RAM with large graphs which can limit the size of a graph that can be reasonably viewed on a given computer.
+* Loading the graph file will take longer, possibly several minutes.
+* Drawing the entire graph will be very slow for large graphs and infeasible for very large graphs.
+
+As an example, I loaded a metagenome assembly with 1,154,476 nodes, 1,277,345 edges and 170,211,366 bases of sequence (those values are only for positive nodes, so they are actually double for the entire graph) using a Mid 2012 Macbook Pro (2.5 GHz Intel Core i5 Ivy Bridge, 16 GB of RAM).  Loading the graph took about 2.5 minutes and Bandage used about 1.8 GB of RAM before drawing it.  With the graph layout iterations setting at a minimum (see [[graph layout and appearance|Graph layout and appearance]]), it took XXX minutes to display the graph, and Bandage's RAM usage peaked at 12 GB.
+
+For these reasons, it is best to reduce a reduced [[graph scope|Graph scope]] with large graphs, such as 'Around nodes' or 'Around BLAST hits'.  If you do view large sections (or the entirety) of the graph, consider these suggestions for improving graphical performance:
+* Reduce the 'Graph layout iterations' setting to a minimum to minimise the time spent on laying out the graph, which can be considerable for large graphs.
+* Increasing the 'Base pairs per segment' setting will reduce the number of segments per node.  This can shorten the layout time and improve visualisation performance.
+* The responsiveness of Bandage is largely dependent on the number of nodes visible at once.  Therefore, zooming into a large graph will improve performance.
+* Drawing text on the graph slows down the graphical performance.  It is therefore recommended to turn off labels for large visualisations.
+* Drawing node outlines slows down graphical performance. Node outlines are off by default (set to 0.0), so it is recommended to use this default setting for large visualisations.
+* Antialiasing (on by default) slows down graphical performance.  Turning this setting off can help with large visualisations.
