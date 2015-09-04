@@ -3,7 +3,7 @@ Graphs produced by [Velvet](https://www.ebi.ac.uk/~zerbino/velvet/) are usually 
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/velvet_graph.png" alt="Velvet graph">
 </p>
-This figure (adapted from Zerbino and Birney, Genome Research, 2008) shows 3 nodes in a de Bruijn graph with a k-mer size of 5.  The node sequences are in the blue rectangles and the k-mer sequences are shown next to the nodes.  It illustrates that the k-mers in each node are reverse complements of the k-mers in the opposite node.  However, the node sequences are not exact reverse complements, but are shifted by a distance of k-1 (4 in this case).
+This figure (adapted from Zerbino and Birney, _Genome Research_, 2008) shows 3 nodes in a de Bruijn graph with a k-mer size of 5.  The node sequences are in the blue rectangles and the k-mer sequences are shown next to the nodes.  It illustrates that the k-mers in each node are reverse complements of the k-mers in the opposite node.  However, the node sequences are not exact reverse complements, but are shifted by a distance of k-1 (4 in this case).
 
 Because each node in a Velvet graph only contains one letter per k-mer, it is common to see complex areas of the graph with very short nodes, sometimes just 1 or 2 bases.
 
