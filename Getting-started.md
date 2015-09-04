@@ -76,7 +76,7 @@ When assembling 100 bp reads in Velvet, a k-mer of 51 would be a good starting p
 
 ### More information
 
-Take a look at these other wiki pages for more information on Bandage functionality:
+Take a look at these other wiki pages for more detailed information on Bandage functionality:
 * [[Graph scope|Graph scope]]
 * [[Single vs double node style|Single vs double node style]]
 * [[Colour schemes|Colour schemes]]
@@ -85,3 +85,4 @@ Take a look at these other wiki pages for more information on Bandage functional
 * [[Command line|Command line]]
 * [[Assembler differences|Assembler differences]]
 * [[Working with very large graphs|Working with very large graphs]]
+* [[Determining contiguity|Determining contiguity]]
