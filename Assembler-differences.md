@@ -20,4 +20,11 @@ When Bandage loads a SPAdes/MEGAHIT graph, it automatically detects these overla
 </p>
 
 ### Trinity
-To be written
+
+Trinity graphs are unique in their node naming scheme.  Assembled Trinity sequences can be grouped at multiple levels: transcript, component, gene and isoform.  For this reason, node names in Bandage for a Trinity graph have prefixes that mirror the headers in the Trinity.fasta file.
+<p align="center">
+  <img src="http://rrwick.github.io/Bandage/images/wiki/trinity_node_names.png" alt="Trinity node names">
+</p>
+These node name prefixes can be useful when finding nodes and specifying graph scope using the 'Partial' match option (see [[graph scope|Graph scope]]).
+
+Trinity graphs do not have the overlap present in SPAdes/MEGAHIT graphs.
