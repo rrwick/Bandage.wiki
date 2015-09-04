@@ -83,3 +83,5 @@ Take a look at these other wiki pages for more information on Bandage functional
 * [[BLAST searches|BLAST searches]]
 * [[Graph layout and appearance|Graph layout and appearance]]
 * [[Command line|Command line]]
+* [[Assembler differences|Assembler differences]]
+* [[Working with very large graphs|Working with very large graphs]]
