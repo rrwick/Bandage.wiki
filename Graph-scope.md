@@ -13,7 +13,7 @@ If you happen to know the node name(s) for areas of the graph for which you are 
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/around_nodes.gif" alt="Around nodes">
 </p>
-By changing 'Match' from 'Exact' to 'Partial', it is possible to find any nodes that contain strings you enter.  This can be especially useful for cases where some nodes have prefixes, as is the case for Trinity graphs (see [[assembler differences|Assembler differences]].
+By changing 'Match' from 'Exact' to 'Partial', it is possible to find any nodes that contain strings you enter.  This can be especially useful for cases where some nodes have prefixes, as is the case for Trinity graphs (see [[assembler differences|Assembler differences]]).
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/partial_node_match.png" alt="Partial node name match">
 </p>
