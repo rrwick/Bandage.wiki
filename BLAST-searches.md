@@ -63,7 +63,7 @@ In the BLAST search window, there is a column in the queries table titled 'Show'
 
 ##### Query paths
 
-Bandage attempts to find possible paths through the graph which represent a query.  This is particularly useful when a single query (such as a gene) is split over multiple nodes.
+Bandage attempts to find possible paths through the graph which represent a query (see [[graph paths|Graph paths]]).  This is particularly useful when a single query (such as a gene) is split over multiple nodes.
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/blast_query_path.png" alt="BLAST query path">
 </p>
