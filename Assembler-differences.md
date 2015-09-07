@@ -8,7 +8,7 @@ This figure (adapted from Zerbino and Birney, _Genome Research_, 2008) shows 3 n
 Because each node in a Velvet graph only contains one letter per k-mer, it is common to see complex areas of the graph with very short nodes, sometimes just 1 or 2 bases.
 
 ### SPAdes/MEGAHIT
-SPAdes and MEGAHIT use a de Bruijn graph like Velvet, but they generate the node sequences differently.  They include the entirety of the first k-mer in each node.
+[SPAdes](http://bioinf.spbau.ru/spades) and [MEGAHIT](https://github.com/voutcn/megahit) use a de Bruijn graph like Velvet, but they generate the node sequences differently.  They include the entirety of the first k-mer in each node.
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/spades_graph.png" alt="SPAdes graph">
 </p>
