@@ -52,3 +52,5 @@ In graphs made by some assemblers, nodes connected by an edge have overlapping s
 ### Circular paths
 
 In the 'Specify exact path' window, there is an tick box for 'Circular path'.  A circular path forms a loop where the sequence at the end directly leads into the sequence at the beginning.  This is useful for extracting circular sequences from an assembly graph, such as bacterial chromosomes or plasmids.
+
+Circular paths, by definition, include the entirety of their constituent nodes and therefore cannot have start/end positions.
