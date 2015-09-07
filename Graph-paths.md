@@ -48,7 +48,9 @@ This will open a new window where you can define a path using the syntax describ
 ##### Overlaps
 
 In graphs made by some assemblers, nodes connected by an edge have overlapping sequences.  Bandage will remove this overlap when creating a path sequence.  Therefore, a path sequence may be shorter than the sequences of its constituent nodes.  See [[assembler differences|Assembler differences]].
-
+<p align="center">
+  <img src="http://rrwick.github.io/Bandage/images/wiki/path_overlap.png" alt="Path overlap">
+</p>
 ### Circular paths
 
 In the 'Specify exact path' window, there is an tick box for 'Circular path'.  A circular path forms a loop where the sequence at the end directly leads into the sequence at the beginning.  This is useful for extracting circular sequences from an assembly graph, such as bacterial chromosomes or plasmids.
