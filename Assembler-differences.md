@@ -29,7 +29,7 @@ MEGAHIT has had the ability to generate graph files since version 0.3.0.  They a
 
 ### Trinity
 
-Trinity graphs are unique in their node naming scheme.  Assembled Trinity sequences can be grouped at multiple levels: transcript, component, gene and isoform.  For this reason, node names in Bandage for a Trinity graph have prefixes that mirror the headers in the Trinity.fasta file.
+[Trinity](http://trinityrnaseq.github.io/) graphs are unique in their node naming scheme.  Assembled Trinity sequences can be grouped at multiple levels: transcript, component, gene and isoform.  For this reason, node names in Bandage for a Trinity graph have prefixes that mirror the headers in the Trinity.fasta file.
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/trinity_node_names.png" alt="Trinity node names">
 </p>
