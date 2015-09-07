@@ -19,7 +19,7 @@ When Bandage loads a SPAdes graph, it automatically detects these overlaps so th
   <img src="http://rrwick.github.io/Bandage/images/wiki/blast_hit_overlap.png" alt="BLAST hit overlap">
 </p>
 
-Note that prior to version 3.5.0, SPAdes had a bug which resulted in missing graph edges.  Therefore, when using Bandage, be sure to use SPAdes v3.5.0 or later.
+SPAdes graphs are saved in a FASTG format, which differs somewhat from the [official FASTG spec](http://fastg.sourceforge.net/).  Bandage currently supports this SPAdes-flavour of FASTG, not the official FASTG format.  Also note that prior to version 3.5.0, SPAdes had a bug which resulted in missing graph edges.  Therefore, when using Bandage, be sure to use SPAdes v3.5.0 or later.
 
 ### MEGAHIT
 
