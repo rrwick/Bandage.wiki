@@ -18,7 +18,7 @@ Before you can do anything else in Bandage, you must load an assembly graph.  Do
   <img src="http://rrwick.github.io/Bandage/images/wiki/load_graph.png" alt="Load graph">
 </p>
 If you need a graph to examine, a small sample graph is included in the Bandage binary zip files.  You can also download a couple of other graphs here:
-* [A _E. coli_ genome assembly from Velvet](http://rrwick.github.io/Bandage/samples/E_coli_LastGraph.zip)
+* [An _E. coli_ genome assembly from Velvet](http://rrwick.github.io/Bandage/samples/E_coli_LastGraph.zip)
 * [A small mouse transcriptome from Trinity](http://rrwick.github.io/Bandage/samples/Trinity.fasta.zip)
 
 Small graphs should load quickly, though it may take some time for very large assembly graphs to load.
