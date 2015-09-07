@@ -86,3 +86,4 @@ Take a look at these other wiki pages for more detailed information on Bandage f
 * [[Assembler differences|Assembler differences]]
 * [[Working with very large graphs|Working with very large graphs]]
 * [[Determining contiguity|Determining contiguity]]
+* [[Graph paths|Graph paths]]
