@@ -1,4 +1,4 @@
-In Bandage, a path is a means of specifying a sequence which extends through multiple nodes.
+In Bandage, a path is a means of specifying a sequence which extends through multiple nodes.  You can use paths to extract sequences, and Bandage also uses paths to describe the location of BLAST queries (see [[BLAST searches|BLAST searches]]).
 
 ### Syntax
 <p align="center">
