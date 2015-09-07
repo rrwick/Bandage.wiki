@@ -9,7 +9,7 @@ It is also possible to build Bandage from source – the instructions are in the
 
 ### In-application help
 
-Many items in Bandage have a help icon next to them: <img src="http://rrwick.github.io/Bandage/images/helptext.png" alt="help text icon" width="16" height="16">.  Click these icons to read a description of that part of Bandage.
+Many items in Bandage have a help icon next to them: <img src="http://rrwick.github.io/Bandage/images/helptext.png" alt="help text icon" width="16" height="16">.  Click these to read a description of that part of Bandage.
 
 ### Load a graph
 
