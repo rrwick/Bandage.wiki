@@ -47,7 +47,7 @@ This will open a new window where you can define a path using the syntax describ
 
 ##### Overlaps
 
-In graphs made by some assemblers, nodes connected by an edge have overlapping sequences.  Bandage will remove this overlap when creating a path sequence.  Therefore, a path sequence may be shorter than the sequences of its constituent nodes.  See [[assembler differences|Assembler differences]].
+In graphs made by some assemblers, nodes connected by an edge have overlapping sequences (see [[assembler differences|Assembler differences]]).  If present, Bandage will remove this overlap when creating a path sequence.  Therefore, a path sequence may be shorter than the sequences of its constituent nodes.
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/path_overlap.png" alt="Path overlap">
 </p>
