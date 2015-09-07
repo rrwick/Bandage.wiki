@@ -43,7 +43,7 @@ This will open a new window where you can define a path using the syntax describ
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/complex_path.png" alt="Complex path">
 </p>
-
+Since it is necessary to specify exact node names, it may be helpful to first draw the graph in double node style (see [[single vs double node style|Single vs double node style]]).
 
 ##### Overlaps
 
@@ -53,7 +53,7 @@ In graphs made by some assemblers, nodes connected by an edge have overlapping s
 </p>
 ### Circular paths
 
-In the 'Specify exact path' window, there is an tick box for 'Circular path'.  A circular path forms a loop where the sequence at the end directly leads into the sequence at the beginning.  This is useful for extracting circular sequences from an assembly graph, such as bacterial chromosomes or plasmids.  Circular paths, by definition, include the entirety of their constituent nodes and therefore cannot have start/end positions.
+In the 'Specify exact path' window, there is a tick box for 'Circular path'.  A circular path forms a loop where the sequence at the end directly leads into the sequence at the beginning.  This is useful for extracting circular sequences from an assembly graph, such as bacterial chromosomes or plasmids.  Circular paths, by definition, include the entirety of their constituent nodes and therefore cannot have start/end positions.
 
 The difference between a circular path and a linear path that contain the same nodes is subtle, and the distinction only really matters for graphs where the nodes sequences overlap (see [[assembler differences|Assembler differences]]).
 
