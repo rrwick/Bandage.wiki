@@ -51,10 +51,13 @@ In graphs made by some assemblers, nodes connected by an edge have overlapping s
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/path_overlap.png" alt="Path overlap">
 </p>
+
 ### Circular paths
 
 In the 'Specify exact path' window, there is a tick box for 'Circular path'.  A circular path forms a loop where the sequence at the end directly leads into the sequence at the beginning.  This is useful for extracting circular sequences from an assembly graph, such as bacterial chromosomes or plasmids.  Circular paths, by definition, include the entirety of their constituent nodes and therefore cannot have start/end positions.
-
+<p align="center">
+  <img src="http://rrwick.github.io/Bandage/images/wiki/circular_path_tick_box.png" alt="Circular path tick box">
+</p>
 The difference between a circular path and a linear path that contain the same nodes is subtle, and the distinction only really matters for graphs where the nodes sequences overlap (see [[assembler differences|Assembler differences]]).
 
 Consider two nodes which make a loop in the graph and therefore have overlaps on both ends.  If you make a linear path from the two nodes, the overlap will be removed in the middle, but the start will still overlap with the end:
