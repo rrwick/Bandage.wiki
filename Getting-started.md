@@ -99,3 +99,4 @@ Take a look at these other wiki pages for more detailed information on Bandage f
 * [[Working with very large graphs|Working with very large graphs]]
 * [[Determining contiguity|Determining contiguity]]
 * [[Graph paths|Graph paths]]
+* [[Effect of kmer size|Effect of kmer size]]
