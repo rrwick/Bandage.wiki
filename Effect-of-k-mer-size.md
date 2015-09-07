@@ -6,37 +6,39 @@ If your graph consists of many separate disconnected subgraphs (i.e. there are m
 
 ### Example
 
+For this example I assembled a _Salmonella_ genome from 100 bp Illumina reads.  Which graph is best depends on your priorities and which sequences you are interested in, though the 61-mer and 71-mer graphs are both pretty good.
+
 ##### 51-mer assembly
 
-This is a _Salmonella_ genome assembled with a k-mer of 51.  The k-mer size is too small, resulting in a complex and tangled graph with 4618 nodes and 6070 edges.
+This k-mer size is too small, resulting in a complex and tangled graph with 4618 nodes and 6070 edges.
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/51mer_graph.png" alt="51-mer assembly graph">
 </p>
 
 ##### 61-mer assembly
 
-This is the graph from the same set of reads, now assembled with a k-mer of 61.  This graph is better than the 51-mer graph – it is much less complex (1357 nodes and 1768 edges) but still has very few dead ends.
+This graph is better than the 51-mer graph – it is much less complex (1357 nodes and 1768 edges) but still has very few dead ends.
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/61mer_graph.png" alt="61-mer assembly graph">
 </p>
 
 ##### 71-mer assembly
 
-This is the graph from the same set of reads, now assembled with a k-mer of 71.  While the complexity of the graph has improved (it has 611 nodes and 765 edges), it now shows many more dead ends.  Whether this graph is better or worse than the 61-mer graph might depend on which sequence(s) you are interested in.
+While the complexity of the graph has improved (it has 611 nodes and 765 edges), it now shows many more dead ends.
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/71mer_graph.png" alt="71-mer assembly graph">
 </p>
 
 ##### 81-mer assembly
 
-This is the graph from the same set of reads, now assembled with a k-mer of 81.  As compared to the 71-mer graph, the complexity has slightly improved (it has 490 nodes and 512 edges), but it has broken into many disconnected parts.
+As compared to the 71-mer graph, the complexity has slightly improved (it has 490 nodes and 512 edges), but it has broken into many disconnected parts.
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/81mer_graph.png" alt="81-mer assembly graph">
 </p>
 
 ##### 91-mer assembly
 
-This is the graph from the same set of reads, now assembled with a k-mer of 91.  The graph has 2386 nodes and 304 edges and mostly consists of disconnected nodes.  This k-mer size is definitely too large.
+This graph has 2386 nodes and 304 edges and mostly consists of disconnected nodes.  This k-mer size is definitely too large.
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/91mer_graph.png" alt="91-mer assembly graph">
 </p>
