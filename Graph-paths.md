@@ -57,7 +57,7 @@ In the 'Specify exact path' window, there is an tick box for 'Circular path'.  A
 
 The difference between a circular path and a linear path that contain the same nodes is subtle, and the distinction only really matters for graphs where the nodes sequences overlap (see [[assembler differences|Assembler differences]]).
 
-Consider two nodes with make a loop in the graph and therefore have overlaps on both ends.  If you make a linear path from the two nodes, the overlap will be removed in the middle, but the start will still overlap with the end:
+Consider two nodes which make a loop in the graph and therefore have overlaps on both ends.  If you make a linear path from the two nodes, the overlap will be removed in the middle, but the start will still overlap with the end:
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/circular_path1.png" alt="Circular path 1">
 </p>
