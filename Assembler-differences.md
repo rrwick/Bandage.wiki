@@ -12,7 +12,7 @@ Because each node in a Velvet graph only contains one letter per k-mer, it is co
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/spades_graph.png" alt="SPAdes graph">
 </p>
-This has important consequences.  First, in a SPAdes graph, a node's sequence is the exact reverse complement of its opposite node.  Second, nodes in a SPAdes graph are never shorter than the k-mer size.  Third, connected nodes overlap by an amount equal to k-1.  In the illustrated example, the sequence TAGACTGATTG and ATTGACCA overlap by 4.
+This has important consequences.  First, in a SPAdes graph, a node's sequence is the exact reverse complement of its opposite node.  Second, nodes in a SPAdes graph are never shorter than the k-mer size.  Third, connected nodes overlap by an amount equal to k-1.  In the illustrated example, the sequences TAGACTGATTG and ATTGACCA overlap by 4.
 
 When Bandage loads a SPAdes graph, it automatically detects these overlaps so they can be removed in path sequences (see [[graph paths|Graph paths]]).  Overlaps can also become apparent when viewing BLAST hits.  If a hit extends to the end of one node of a SPAdes graph, the connected nodes may also show small hits in the overlap region.
 <p align="center">
