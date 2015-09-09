@@ -1,3 +1,3 @@
-Custom sidebar line 1
+[[Home|Home]]
 
-Custom sidebar line 1
+[[Getting started|Getting started]]
