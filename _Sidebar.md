@@ -1,5 +1,3 @@
-### Bandage wiki
-
 * [[Home]]
 * [[Getting started]]
 * Media:
