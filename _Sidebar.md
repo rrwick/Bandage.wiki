@@ -19,3 +19,4 @@
 * Media:
   * [[Screenshots|Screenshots]]
   * [[YouTube videos|YouTube videos]]
+* [[Credits]]
