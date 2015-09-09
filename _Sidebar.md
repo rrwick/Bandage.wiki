@@ -1,8 +1,10 @@
+### Bandage
+
 [[Home]]
 
 [[Getting started]]
 
-Media:
+##### Media:
 
 * [[Screenshots|Screenshots]]
 * [[YouTube videos|YouTube videos]]
