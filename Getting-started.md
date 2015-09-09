@@ -1,6 +1,6 @@
 ### Installation
 
-Go to either the [Bandage website](http://rrwick.github.io/Bandage/) or the [GitHub releases page](https://github.com/rrwick/Bandage/releases) to download pre-built binaries for Mac, Windows or Linux.  The Mac and Windows versions should come with all necessary libraries included.
+Go to either the [Bandage website](http://rrwick.github.io/Bandage/) or the [GitHub releases page](https://github.com/rrwick/Bandage/releases) to download pre-built 64 bit binaries for Mac, Windows or Linux.  The Mac and Windows versions should come with all necessary libraries included and should work on OS X 10.7 or later and Windows 7 or later.
 
 The Linux version is available in two flavours: dynamically-linked, which does not contain the GUI code, and statically-linked, which does.  The dynamically-linked version is preferable, as it will use native GUI components.  It may work immediately on modern Linux distributions, or it may be necessary to install the Qt5 library.  The statically-linked version of Bandage has fewer dependencies, but uses non-native GUI components.
 
