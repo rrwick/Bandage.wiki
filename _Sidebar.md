@@ -14,6 +14,8 @@
 * Assembly:
   * [[Assembler differences]]
   * [[Effect of kmer size]]
+* Example uses:
+  * [[Simple example]]
 * Media:
   * [[Screenshots|Screenshots]]
   * [[YouTube videos|YouTube videos]]
