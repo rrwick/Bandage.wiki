@@ -1,0 +1,32 @@
+### Credits
+
+Bandage is made by Ryan Wick (rrwick@gmail.com) in [Kathryn Holt](http://www.biochemistry.unimelb.edu.au/research/res_holt.html)'s [research group](http://holtlab.net/) at the Bio21 institute in the University of Melbourne.
+<p align="center">
+  <img src="http://rrwick.github.io/Bandage/images/wiki/uni_melb.png" alt="University of Melbourne and Bio21 logos">
+</p>
+
+### Citation
+
+If you use Bandage in your research, please cite the following publication: [Wick R.R., Schultz M.B., Zobel J. & Holt K.E. (2015), Bandage: interactive visualization of _de novo_ genome assemblies, _Bioinformatics_.](http://bioinformatics.oxfordjournals.org/content/early/2015/07/11/bioinformatics.btv383)
+
+### Acknowledgements
+
+Research supervisors:
+* [Kathryn Holt](http://www.biochemistry.unimelb.edu.au/research/res_holt.html)
+* [Justin Zobel](http://people.eng.unimelb.edu.au/jzobel/)
+* [Mark Schultz](http://www.genetics.unimelb.edu.au/person/academics/mschultz.html)
+
+Early users/testers:
+* Simon Gladman
+* Jane Hawkey
+* Zoe Dyson
+* Yu Wan
+* Torsten Seemann
+* David Edwards
+
+### Awards
+
+Bandage won the [2015 National iAward](http://www.iawards.com.au/index.php/winners/2015-winners/2015-national-winners) in the postgraduate student category.
+<p align="center">
+  <img src="http://rrwick.github.io/Bandage/images/iawards.png" alt="iAward logo">
+</p>
