@@ -1,2 +1,8 @@
-[[Home|Home]]
-[[Getting started|Getting started]]
+[[Home]]
+
+[[Getting started]]
+
+Media:
+
+* [[Screenshots|Screenshots]]
+* [[YouTube videos|YouTube videos]]
