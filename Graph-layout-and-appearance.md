@@ -30,7 +30,7 @@ To prevent nodes with very high read depth from appearing excessively wide, the 
 </p>
 
 ### Text appearance
-Control over the node label text is available in the 'Text appearance' section of Bandage settings:
+Control over node label text is available in the 'Text appearance' section of Bandage settings:
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/text.gif" alt="Text appearance">
 </p>
