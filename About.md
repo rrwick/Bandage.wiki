@@ -1,6 +1,6 @@
 ### About me
 <p align="center">
-  <img src="http://rrwick.github.io/Bandage/images/wiki/ryan.jpg" alt="Ryan Wick">
+  <img src="http://rrwick.github.io/Bandage/images/wiki/ryan_wick.jpg" alt="Ryan Wick">
 </p>
 My name is Ryan Wick, and I made Bandage while doing a Master's in Bioinformatics at the University of Melbourne.  I am originally from the US, where I did my undergraduate degree in Biology at the University of Wisconsin–Madison.
 
