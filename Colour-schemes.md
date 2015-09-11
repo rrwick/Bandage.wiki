@@ -5,7 +5,7 @@ Bandage has multiple different node colouring schemes that can be selected via a
 
 ### Random colours
 
-This colour scheme gives each node a random hue.  The colours are different each time it is selected, so changing the scheme away from and back to 'Random colours' will result in different colours.
+This colour scheme gives each node a random hue.  The colours are different each time it is selected, so changing the scheme away from and back to 'Random colours' will result in different node colours.
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/random_colours.png" alt="Random colours">
 </p>
@@ -33,11 +33,11 @@ This colour scheme gives all nodes the same colour and highlights BLAST hits on 
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/blast_solid_colours.png" alt="BLAST hits (solid)">
 </p>
-This scheme is useful when multiple BLAST queries are displayed on the graph simultaneously.  The colour of the nodes is configurable in the 'BLAST colour scheme' section of Bandage settings.  The colours for each hit is configurable by clicking the colour button in the BLAST queries table in the BLAST search window.
+This scheme is useful when multiple BLAST queries are displayed on the graph simultaneously.  The colour of the nodes is configurable in the 'BLAST colour scheme' section of Bandage settings.  The colour for each hit is configurable by clicking the colour button in the BLAST queries table in the BLAST search window.
 
 ### BLAST hits (rainbow)
 
-This colour scheme gives all nodes the same colour and highlights BLAST hits on the nodes using a colour specific to the position in the BLAST query.
+This colour scheme gives all nodes the same colour and highlights BLAST hits on the nodes using colours related to the position in the BLAST query.
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/blast_rainbow_colours.png" alt="BLAST hits (rainbow)">
 </p>
@@ -65,7 +65,7 @@ This colour scheme allows the user to apply any colour to selected nodes.
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/custom_colours.png" alt="Custom colours">
 </p>
-When nodes are selected, a 'Set colour' button is available on the right side of the main Bandage window (in the selection panel).  Clicking this button produces a colour picker to choose a node colour.
+When nodes are selected, a 'Set colour' button is available on the right side of the main Bandage window (in the selection panel).  Clicking this button produces a colour picker where you can choose a node colour.
 
 ### Other colours
 
