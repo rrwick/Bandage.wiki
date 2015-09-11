@@ -15,7 +15,7 @@ In some graphs, such as the example shown above, paths exist which connect a nod
   <img src="http://rrwick.github.io/Bandage/images/wiki/single_nodes.png" alt="Single mode">
 </p>
 
-By selecting 'Single' in the 'Graph drawing' section of the main Bandage window (the default setting), you can view the graph in single node style.  In this mode, a single node is drawn to the screen to represent both nodes in a complementary pair.  Since the visualised nodes represent both directions, they do not have arrowheads.
+By selecting 'Single' in the 'Graph drawing' section of the main Bandage window (the default setting), you can view the graph in single node style.  In this mode, one node is drawn to the screen to represent both nodes in a complementary pair.  Since the visualised nodes represent both directions, they do not have arrowheads and are named without a '+' or '-'.
 
 Graphs drawn in single style are visually simpler.  They have half the number of displayed nodes and edges, which results in a less cluttered appearance and improved performance.  However, complex areas of the graph can be more difficult to understand in single style.
 
