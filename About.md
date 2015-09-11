@@ -31,6 +31,10 @@ Early users/testers:
 * Torsten Seemann
 * David Edwards
 
+Contributors:
+* Rayan Chikhi
+* Elmar Pruesse
+
 ### Awards
 
 Bandage won the [2015 National iAward](http://www.iawards.com.au/index.php/winners/2015-winners/2015-national-winners) in the postgraduate student category.
