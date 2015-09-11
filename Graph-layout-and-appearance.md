@@ -7,7 +7,7 @@ by default, Bandage will automatically determine an appropriate 'Base pairs per 
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/bp_per_segment.gif" alt="Base pairs per segment">
 </p>
-The 'Graph layout iterations' setting controls how long Bandage spends positioning the nodes.  A low value makes graph layout faster, but can result in messier layouts.  A high value makes graph layout slower, but can result in cleaner layouts.  Lower settings are recommended for large graphs.
+The 'Graph layout iterations' setting controls how long Bandage spends positioning the nodes.  A low value makes graph layout faster, but can result in messier layouts.  A high value makes graph layout slower, but often gives cleaner layouts.  Lower settings are recommended for large graphs.
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/layout_quality.gif" alt="Graph layout iterations">
 </p>
