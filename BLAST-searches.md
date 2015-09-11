@@ -1,4 +1,4 @@
-Bandage uses BLAST to search for sequences in the assembly graph, and it can then display the BLAST hits on the graph visualisation.  It can use both blastn (for nucleotide queries) and tblastn (for protein queries).
+Bandage uses [BLAST](http://blast.ncbi.nlm.nih.gov/Blast.cgi) to search for sequences in the assembly graph, and it can then display the hits on the graph visualisation.  It can use both blastn (for nucleotide queries) and tblastn (for protein queries).
 
 ### BLAST installation
 
