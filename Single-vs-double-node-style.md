@@ -6,9 +6,9 @@ Due to the complementary nature of DNA, assembly graph nodes actually come in pa
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/double_nodes.png" alt="Double mode">
 </p>
-By selecting 'Double' in the 'Graph drawing' section of the main Bandage window, you can view the graph in double node style.  In this mode, the two nodes in a pair are drawn separately – the full graph structure is illustrated.  Since nodes in an assembly graph have directionality, these nodes are drawn with arrow heads on their 3' ends.
+By selecting 'Double' in the 'Graph drawing' section of the main Bandage window, you can view the graph in double node style.  In this mode, the two nodes in a pair are drawn separately – the full graph structure is illustrated.  Since nodes in an assembly graph have directionality, these nodes are drawn with arrowheads on their 3' ends.
 
-In some graphs, such as the example shown above, paths exists which connect a node to its reverse complement.  For these cases, the double node style can be useful in understanding complex areas.  However, for simpler graphs, double style can be an unnecessary complication.
+In some graphs, such as the example shown above, paths exist which connect a node to its reverse complement.  For these cases, the double node style can be useful in understanding complex areas.  However, for simpler graphs, double style may be an unnecessary complication.
 
 ### Single node style
 <p align="center">
