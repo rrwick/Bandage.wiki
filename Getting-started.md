@@ -28,7 +28,7 @@ After the graph is loaded, you can click the 'Draw graph' button to draw the gra
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/draw_graph.png" alt="Draw graph">
 </p>
-For smaller graphs, such as a bacterial genome, drawing the entire graph is usually feasible.  However, for a larger graph, such as a metagenome or eukaryote assembly, it may be necessary to reduce the graph scope before drawing the graph (see [[graph scope|Graph scope]]).
+For smaller graphs, such as a bacterial genome, drawing the entire graph is usually feasible.  However, for a larger graph, such as a metagenome or eukaryote assembly, it is advisable to reduce the graph scope before drawing the graph (see [[graph scope|Graph scope]]).
 
 ### Controls
 
