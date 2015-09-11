@@ -10,6 +10,7 @@ I now continue to develop Bandage as a research assistant in [Kathryn Holt](http
 ### Contact
 
 Email: rrwick@gmail.com
+
 Twitter: @rrwick
 
 ### Citation
