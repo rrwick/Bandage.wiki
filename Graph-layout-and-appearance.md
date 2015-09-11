@@ -13,7 +13,7 @@ The 'Graph layout iterations' setting controls how long Bandage spends positioni
 </p>
 
 ### Graph appearance
-The 'Graph appearance' section of Bandage settings controls graph edges, node outlines and anti-aliasing.
+The 'Graph appearance' section of Bandage settings controls graph edges, node outlines and antialiasing.
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/graph_appearance.gif" alt="Graph appearance iterations">
 </p>
