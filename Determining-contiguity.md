@@ -2,7 +2,7 @@ The 'Colour by contiguity' colour scheme allows you to choose a node and then vi
 
 ### Logic
 
-Bandage uses the following logic to determine contiguity: For a node (A) to be contiguous with another node (B) one of the two following statements must be true: one of the edges connected to node A leads unambigu- ously to node B, across all possible paths. Or the opposite scenario: one of the edges connected to node B leads unambiguously to node A, across all possible paths.
+Bandage uses the following logic to determine contiguity: For a node (A) to be contiguous with another node (B) one of the two following statements must be true: one of the edges connected to node A leads unambiguously to node B, across all possible paths. Or the opposite scenario: one of the edges connected to node B leads unambiguously to node A, across all possible paths.
 
 ### Colours
 
@@ -34,7 +34,7 @@ An equivalent way to look at the concept of contiguity is to consider the possib
 
 ### Search depth
 
-To keep calculation times reasonable, Bandage limits the search depth it uses when performing contiguity determination.  This value (default of 15) can be adjusted in the 'Contiguity colour scheme' section of the Bandage settings.  Larger values can potentially find more distant contiguous nodes, at the cost of additional computation.
+To keep calculation times reasonable, Bandage limits the search depth it uses when performing contiguity determination.  This value (default of 15) can be adjusted in the 'Contiguity colour scheme' section of the Bandage settings.  Larger values can potentially find more distant contiguous nodes, at the cost of additional computation time.
 
 ### Example application: gene context in a metagenome
 
