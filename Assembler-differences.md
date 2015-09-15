@@ -5,14 +5,14 @@ Graphs produced by [Velvet](https://www.ebi.ac.uk/~zerbino/velvet/) are usually 
 </p>
 This figure (adapted from Zerbino and Birney, _Genome Research_, 2008) shows 3 nodes in a de Bruijn graph with a k-mer size of 5.  The node sequences are in the blue rectangles and the k-mer sequences are shown next to the nodes.  It illustrates that the k-mers in each node are reverse complements of the k-mers in the opposite node.  However, the node sequences are not exact reverse complements, but are shifted by a distance of k-1 (4 in this case).
 
-Because each node in a Velvet graph only contains one letter per k-mer, it is common to see complex areas of the graph with very short nodes, sometimes just 1 or 2 bases.
+Because each node in a Velvet graph only contains one base per k-mer, some nodes may have very short sequences, sometimes just 1 or 2 bases.
 
 ### SPAdes
 [SPAdes](http://bioinf.spbau.ru/spades) uses a de Bruijn graph like Velvet, but it generates the node sequences differently.  They include the entirety of the first k-mer in each node.
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/spades_graph.png" alt="SPAdes graph">
 </p>
-This has important consequences.  First, in a SPAdes graph, a node's sequence is the exact reverse complement of its opposite node.  Second, nodes in a SPAdes graph are never shorter than the k-mer size.  Third, connected nodes overlap by an amount equal to k-1.  In the illustrated example, the sequences TAGACTGATTG and ATTGACCA overlap by 4.
+This has important consequences.  First, in a SPAdes graph, a node's sequence is the exact reverse complement of its opposite node.  Second, nodes in a SPAdes graph are never shorter than the k-mer size.  Third, connected nodes overlap.
 
 When Bandage loads a SPAdes graph, it automatically detects these overlaps so they can be removed in path sequences (see [[graph paths|Graph paths]]).  Overlaps can also become apparent when viewing BLAST hits.  If a hit extends to the end of one node of a SPAdes graph, the connected nodes may also show small hits in the overlap region.
 <p align="center">
