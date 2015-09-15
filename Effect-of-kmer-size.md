@@ -1,4 +1,6 @@
-The structure of an assembly graph is highly dependant on the k-mer size used for assembly. Small k-mers result in shorter contigs but with lots of connections, while large k-mers can result in longer contigs but with fewer connections.
+The structure of an assembly graph is highly dependent on the k-mer size used for assembly. Small k-mers result in shorter contigs with lots of connections, while large k-mers can result in longer contigs with fewer connections.
+
+The ideal k-mer size depends on the read length and the read depth and sequence complexity.  If you have longer reads and/or higher read depth, you can use larger k-mers which are useful in resolving complex areas of the graph.  Conversely, if you have shorter reads and/or lower read depth, you may have to use shorter k-mers.
 
 When assembling 100 bp reads in Velvet, a k-mer of 61 would be a good starting point, and then adjust up or down as needed. SPAdes conducts assembly multiple times using different k-mers, so you can look at the FASTG files for each assembly (in folders named like K21, K33, etc.) to find the best graph for viewing in Bandage.
 
