@@ -10,6 +10,12 @@ It is also possible to build Bandage from source – the instructions are in the
 
 Many items in Bandage have a help icon next to them: <img src="http://rrwick.github.io/Bandage/images/helptext.png" alt="help text icon" width="16" height="16">.  Click these to read a description of that part of Bandage.
 
+### Supported formats
+
+Bandage currently supports loading assembly graphs in the LastGraph format (used by [Velvet](https://www.ebi.ac.uk/~zerbino/velvet/)), the FASTG format (used by [SPAdes](http://bioinf.spbau.ru/spades) and [MEGAHIT](https://github.com/voutcn/megahit)) and the Trinity.fasta format (used by [Trinity](http://trinityrnaseq.github.io/)).  See [[assembler differences|Assembler differences]] for more information.
+
+[GFA](https://github.com/pmelsted/GFA-spec) files can also be loaded, but Bandage support for these files is bare-bones at the moment.
+
 ### Load a graph
 
 Before you can do anything else in Bandage, you must load an assembly graph.  Do this by choosing 'Load graph' from the 'File' menu.
