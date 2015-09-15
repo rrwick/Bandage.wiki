@@ -20,7 +20,7 @@ The amount of time this takes depends on the size of the graph.  The BLAST datab
 
 ##### Loading queries
 
-BLAST queries can be loaded from a FASTA file (which may contain multiple sequences) or pasted in manually.  Both nucleotide and protein queries can be used.  Each query is given a colour which can be changed by clicking on the colour's button.  A query's name can be changed by editing the 'Query name' cell in the table.
+BLAST queries can be loaded from a FASTA file (which may contain multiple sequences) or typed/pasted in manually.  Both nucleotide and protein queries can be used.  Each query is given a colour which can be changed by clicking the colour's button.  A query's name can be changed by editing the 'Query name' cell in the table.
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/blast_queries.png" alt="BLAST queries">
 </p>
@@ -38,14 +38,14 @@ Click the 'Run BLAST search' button to actually conduct the search.  The amount 
 
 ##### Raw output
 
-After the BLAST search completes, the results will appear in the table at the bottom of the BLAST search window.  These are the results as outputted by the BLAST command line tools, and they can be sorted by various columns.
+After the BLAST search completes, the results will appear in the table at the bottom of the BLAST search window.  These are the results as outputted by the BLAST command line tools, and they can be sorted by clicking in the column headers.
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/raw_blast_results.png" alt="Raw BLAST results">
 </p>
 
 ##### On graph
 
-In the main Bandage window, there is a drop-down menu where you can select which query (or all queries) to display on the graph.  These can be highlighted in colour using two of Bandage's colour modes:
+In the main Bandage window, there is a drop-down menu where you can select which query (or all queries) to display on the graph.  These can be highlighted in colour using two of Bandage's [[colour schemes|Colour schemes]]:
 * BLAST hits (solid): displays each BLAST hit using the colour of the corresponding query.  This mode is useful when displaying multiple queries on the graph at once.
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/solid_blast.png" alt="BLAST hits (solid)">
