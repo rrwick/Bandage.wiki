@@ -35,7 +35,7 @@ The resulting path sequence will contain the entirety of the constituent nodes.
 
 ##### Complex paths
 
-If you wish to export the sequence for a more complex path (loops, start/end positions, etc.), the above approach will not work.  Instead, you must select 'Specify exact path for copy/save' from the 'Output' menu.
+If you wish to export the sequence for a more complex path (containing loops, start/end positions, etc.), the above approach will not work.  Instead, you must select 'Specify exact path for copy/save' from the 'Output' menu.
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/specify_exact_path.png" alt="Specify exact path">
 </p>
@@ -64,7 +64,7 @@ Consider two nodes which make a loop in the graph and therefore have overlaps on
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/circular_path1.png" alt="Circular path 1">
 </p>
-In contrast, if a circular path is made with the same two nodes, then the overlap between start and end will also be removed, resulting in a sequence that is forms a perfect loop:
+In contrast, if a circular path is made with the same two nodes, then the overlap between start and end will also be removed, resulting in a sequence that forms a perfect loop:
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/circular_path2.png" alt="Circular path 2">
 </p>
