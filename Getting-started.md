@@ -85,6 +85,13 @@ Note that on a Mac, the Command key (⌘) is used instead of the Ctrl key in the
   <img src="http://rrwick.github.io/Bandage/images/wiki/rotate.gif" alt="Rotate">
 </p>
 
+##### Touchpad navigation
+
+If your OS and touchpad support these gestures (Macs and OS X do), they can be used in Bandage:
+* Two-finger scroll to pan the view.
+* Two-finger pinch to zoom in and out.
+* Two-finger rotate to rotate the view.
+
 ##### Keyboard navigation controls
 
 * It is first necessary to click in the viewport (or use tab until it is selected) so it will receive keyboard input.
