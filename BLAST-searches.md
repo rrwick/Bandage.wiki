@@ -28,13 +28,8 @@ Some information regarding the queries (hits, percent found and paths) are not a
 
 ##### Running a BLAST search
 
-Before a BLAST search is run, you may type in additional command line parameters to be used by blastn and/or tblastn.  Refer to the [BLAST documentation](http://www.ncbi.nlm.nih.gov/books/NBK279675/) for a full list of available options.
+Before a BLAST search is run, you may type in additional command line parameters to be used by blastn and/or tblastn.  Refer to the [BLAST documentation](http://www.ncbi.nlm.nih.gov/books/NBK279675/) for a full list of available options.  Bandage can also filter the BLAST hits by a number of values.  Click the 'Set BLAST hit filters' button to configure these filters.
 
-Bandage can also filter the BLAST hits by a number of values.  Click the 'Set BLAST hit filters' button to configure these filters.
-
-<p align="center">
-  <img src="http://rrwick.github.io/Bandage/images/wiki/run_blast_search.png" alt="Run BLAST search">
-</p>
 Click the 'Run BLAST search' button to actually conduct the search.  The amount of time this takes depends on the size of the graph and the number of BLAST queries.
 
 ### Viewing and interpreting BLAST results
