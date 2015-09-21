@@ -24,3 +24,10 @@ The 'Around BLAST hits' scope works similarly to the 'Around nodes' scope, excep
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/around_blast.gif" alt="Around BLAST hits">
 </p>
+
+### Read depth range
+
+The 'Read depth range' scope allow you to only visualise nodes which are within a defined range of read depths.  This can be useful for excluding node with very low or very high read depths.
+<p align="center">
+  <img src="http://rrwick.github.io/Bandage/images/wiki/read_depth_scope.gif" alt="Read depth range">
+</p>
