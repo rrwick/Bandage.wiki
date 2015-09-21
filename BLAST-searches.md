@@ -72,3 +72,14 @@ The number of BLAST query paths is visible in the 'Paths' column of the queries 
   <img src="http://rrwick.github.io/Bandage/images/wiki/blast_query_paths_table.png" alt="BLAST query paths table">
 </p>
 The criteria Bandage uses to determine query paths are configurable in the 'BLAST query paths' section of Bandage's settings.
+
+
+### Web BLAST node sequences
+
+It is also possible to use the NCBI BLAST web page to identify node sequences.  With one or more nodes selected, choose the 'Web BLAST selected nodes' item in the 'Output' menu.
+
+If the selected nodes have a total length of about 8 kilobases or less, Bandage will load the NCBI BLAST webpage with your sequences already present in the query section.  You can then adjust the search options and click 'BLAST' to perform the search.
+<p align="center">
+  <img src="http://rrwick.github.io/Bandage/images/wiki/web_blast.png" alt="Web BLAST">
+</p>
+However, if your selected sequences are longer than about 8 kilobases, then they are too long to pass to the BLAST web site via the URL.  In this case, Bandage will put the sequences in your computer's clipboard and load the NCBI BLAST webpage.  You must then paste your sequence into the query box before beginning the BLAST search.
