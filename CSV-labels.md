@@ -27,6 +27,10 @@ Name,Double length,Half length
 4,246,61.5
 ```
 
+### Loading CSV label data
+
+To load a CSV file containing node labels, use the 'Load CSV label data' menu item in Bandage's 'File' menu.
+
 ### Display on graph
 
 To view the loaded labels, tick the 'CSV data' box in the 'Node labels' section of the main Bandage window.  You can then use the drop down menu to choose which column of the CSV file to display.
