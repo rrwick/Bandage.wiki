@@ -11,6 +11,7 @@
   * [[Graph paths]]
   * [[Command line]]
   * [[Working with very large graphs]]
+  * [[CSV labels]]
 * Assembly:
   * [[Assembler differences]]
   * [[Effect of kmer size]]
