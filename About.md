@@ -6,7 +6,7 @@ My name is Ryan Wick, and I made Bandage while doing a Master's in Bioinformatic
 
 I now continue to develop Bandage as a research assistant in [Kathryn Holt](http://www.biochemistry.unimelb.edu.au/research/res_holt.html)'s [research group](http://holtlab.net/) at the Bio21 institute in the University of Melbourne.
 <p align="center">
-  <img src="http://rrwick.github.io/Bandage/images/wiki/uni_melb.png" alt="University of Melbourne and Bio21 logos">
+  <img src="http://rrwick.github.io/Bandage/images/wiki/uni_melb.png" alt="University of Melbourne and Centre for Systems Genomics logos">
 </p>
 
 ### Contact
