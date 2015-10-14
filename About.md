@@ -13,7 +13,7 @@ I now continue to develop Bandage as a research assistant in [Kathryn Holt](http
 
 Email: rrwick@gmail.com
 
-Twitter: @rrwick
+Twitter: [@rrwick](https://twitter.com/rrwick)
 
 ### Citation
 
