@@ -12,6 +12,7 @@
   * [[Command line]]
   * [[Working with very large graphs]]
   * [[CSV labels]]
+  * [[Editing graphs]]
 * Assembly:
   * [[Assembler differences]]
   * [[Effect of kmer size]]
