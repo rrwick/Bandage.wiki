@@ -73,5 +73,5 @@ If only one node is selected, you may use this action to rename the node.  Node 
 If one or more nodes are selected, you may use this action to adjust their read depth.
 
 <p align="center">
-  <img src="http://rrwick.github.io/Bandage/images/wiki/change_read_depth.png" alt="Change node read depth">
+  <img src="http://rrwick.github.io/Bandage/images/wiki/change_node_read_depth.png" alt="Change node read depth">
 </p>
