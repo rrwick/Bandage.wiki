@@ -64,6 +64,14 @@ This action can be completed using Shift+Ctrl+M (Shift+⌘+M on Mac).
 
 If only one node is selected, you may use this action to rename the node.  Node names cannot contain spaces, tabs, newlines or commas, and you cannot use a name that is already used by a node in the graph.
 
+<p align="center">
+  <img src="http://rrwick.github.io/Bandage/images/wiki/change_node_name.png" alt="Change node name">
+</p>
+
 ### Change node read depth
 
 If one or more nodes are selected, you may use this action to adjust their read depth.
+
+<p align="center">
+  <img src="http://rrwick.github.io/Bandage/images/wiki/change_read_depth.png" alt="Change node read depth">
+</p>
