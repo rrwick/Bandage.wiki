@@ -1,6 +1,6 @@
 This page describes the various ways that a user can alter a graph using Bandage.  They can all be accessed via the 'Edit' menu in Bandage's main menu bar.  Note that most of these features first appeared in v0.7.0, so if you do not see them, please download a more recent version.
 
-None of these actions will alter an assembly graph file – i.e. unwanted edits can always be undone by reloading the graph from file.  If you wish to save your edited graph, Bandage can output to GFA files (see [[Graph output]]).
+None of these actions will alter an assembly graph file – i.e. unwanted edits can always be undone by reloading the graph from file.  If you wish to save your edited graph, Bandage can output to GFA files (see [[Output]]).
 
 ### Hide selected nodes
 
