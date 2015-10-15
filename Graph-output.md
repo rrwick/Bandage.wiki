@@ -6,9 +6,28 @@ Bandage can save sequence files in FASTA format and graph files in [GFA format](
 
 This action will put the sequences for selected nodes in your computer's clipboard.  Each node sequence is given its own line, and there are no headers.
 
+```
+GCCTTGACCACCGAAGCCGCCT
+GGCGGCTTCGGTGGTCAAGGCGGC
+GCCTTGACCACCGAAGCCGCCCTGACCACCGAAGCCGCCTTGA
+```
+
+This action can be completed using Ctrl+C (⌘+C on Mac).
+
 ### Save selected node sequences to FASTA
 
 This action will save a FASTA file containing the sequences for selected nodes.  Each node sequence gets a header which contains the node name, length and read depth.
+
+```
+>NODE_512+_length_22_cov_107
+GCCTTGACCACCGAAGCCGCCT
+>NODE_513+_length_24_cov_170
+GGCGGCTTCGGTGGTCAAGGCGGC
+>NODE_811+_length_43_cov_52.0909
+GCCTTGACCACCGAAGCCGCCCTGACCACCGAAGCCGCCTTGA
+```
+
+This action can be completed using Ctrl+S (⌘+S on Mac).
 
 ### Copy selected path sequence to clipboard
 
