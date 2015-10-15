@@ -1,1 +1,37 @@
-This is a future Bandage feature - stay tuned!
+This page describes the various ways that a user can alter a graph using Bandage.  They can all be accessed via the 'Edit' menu in Bandage's main menu bar.  Note that most of these features first appeared in v0.7.0, so if you do not see them, please download a more recent version.
+
+None of these actions will alter an assembly graph file – i.e. unwanted edits can always be undone by reloading the graph from file.  If you wish to save your edited graph, Bandage can output to GFA files (see [[Graph output]]).
+
+### Hide selected nodes
+
+This action will remove the selected nodes from the visualisation, but not from the actual graph.  Any edges connected to the hidden nodes will also be hidden.  However, you cannot hide only edges – i.e. if both of an edge's nodes are shown in the graph, the edge will always be shown.
+
+Since hiding nodes does not remove them from the graph, by clicking 'Draw graph' again you will redo the graph layout and the hidden nodes will be show once more.
+
+This action can be completed using Backspace (Delete on Mac).
+
+### Remove selection from graph
+
+This action will remove the selected nodes and edges from the graph.  The change in the graph will be reflected in the graph information section of the main Bandage window.  Edges can removed separately from their nodes, disconnecting components in the graph.  However, when a node is removed, all of its edges are also removed.  Also note that nodes and edges are always removed in their complementary pairs – e.g. it is not possible to remove a positive node while leaving its negative counterpart in the graph.
+
+Unlike using 'Hide selected nodes', the removed components of the graph are permanently gone and cannot be seen by redrawing the graph. To restore removed components, you must reloading the graph file.
+
+This action can be completed using Shift+Backspace (Shift+Delete on Mac).
+
+### Duplicate selected nodes
+
+This action will duplicate each of the selected nodes in the graph.  Of the two resulting nodes, one will keep the original node name and the other will have '_copy' appended to the end of its name.  All of the nodes edges will also be duplicated.
+
+The node's read depth is split between 
+
+This action can be completed using Ctrl+D (⌘+D on Mac).
+
+### Merge selected nodes
+
+This action can be completed using Ctrl+M (⌘+M on Mac).
+
+### Merge all possible nodes
+
+This action may be particularly useful for Trinity.fasta graphs, where long linear strings of nodes are common.  Performing 'Merge all possible nodes' on such a graph can greatly simplify it.
+
+This action can be completed using Shift+Ctrl+M (Shift+⌘+M on Mac).
