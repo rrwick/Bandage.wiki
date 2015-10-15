@@ -20,18 +20,20 @@ This action can be completed using Shift+Backspace (Shift+Delete on Mac).
 
 ### Duplicate selected nodes
 
-This action will duplicate each of the selected nodes in the graph.  Of the two resulting nodes, one will keep the original node name and the other will have '_copy' appended to the end of its name.  All of the nodes edges will also be duplicated.
+This action will duplicate each of the selected nodes in the graph.  Of the two resulting nodes, one will keep the original node name and the other will have '_copy' appended to the end of its name.  All of the nodes edges will also be duplicated.  Nodes are always duplicated with their complement nodes, so if you are viewing the graph in double style (see [[Single vs double node style]]), you will see both the positive and negative nodes be duplicated.
 
-The node's read depth is split between 
+The node's read depth is split between the two resulting nodes.  E.g. if the original node had a read depth of 50.0, the two resulting nodes will each have a depth of 25.0.
 
 This action can be completed using Ctrl+D (⌘+D on Mac).
 
 ### Merge selected nodes
 
+This action will merge selected nodes, if possible.  Nodes can be merged if they form a simple, unbranching path.  Any branching will prevent a merge from occurring.
+
 This action can be completed using Ctrl+M (⌘+M on Mac).
 
 ### Merge all possible nodes
 
-This action may be particularly useful for Trinity.fasta graphs, where long linear strings of nodes are common.  Performing 'Merge all possible nodes' on such a graph can greatly simplify it.
+This action will look through the entire graph and merge any nodes that can be merged.  It is particularly useful for Trinity.fasta graphs, where long linear strings of nodes are common.  Performing 'Merge all possible nodes' on such a graph can greatly simplify it.
 
 This action can be completed using Shift+Ctrl+M (Shift+⌘+M on Mac).
