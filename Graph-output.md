@@ -33,11 +33,22 @@ This action can be completed using Ctrl+S (⌘+S on Mac).
 
 ### Copy selected path sequence to clipboard
 
-This action will copy a path sequence to the clipboard.  It only works if the selected nodes form an unambiguous path through the graph.  See [[Graph paths]] for more information.
+This action will copy a single path sequence to the clipboard.  It only works if the selected nodes form an unambiguous path through the graph.  See [[Graph paths]] for more information.
+
+Example:
+```
+GCCGCCTTGACCACCGAAGCCGCCTTGACCACCG
+```
 
 ### Save selected path sequence to FASTA
 
 This action will save a path sequence to a FASTA file.  The FASTA header will contain a comma-delimited list of the nodes in the path.  It only works if the selected nodes form an unambiguous path through the graph.  See [[Graph paths]] for more information.
+
+Example:
+```
+>513-,512+,781-,106+,73+
+GCCGCCTTGACCACCGAAGCCGCCTTGACCACCG
+```
 
 ### Specify exact path for copy/save
 
@@ -50,6 +61,19 @@ This action will save a GFA file of the entire graph.  Even nodes and edges that
 ### Save visible graph to GFA
 
 This action will save a GFA file of the nodes and edges currently visible in the graph.  Nodes and edges that have been hidden from the graph will not be included (see [[Editing graphs]]).
+
+Example:
+```
+S	106	TTGACCACCGAAGCCGCCTTGA	LN:i:22	RC:i:2442
+S	512	GCCTTGACCACCGAAGCCGCCT	LN:i:22	RC:i:2354
+S	781	CAAGGCGGCTTCGGTGGTCAAGG	LN:i:23	RC:i:3807
+S	885	GTGGCTTCGGTGGTCAAGGCGCTGGCTTTGGTGGTGCTCAAGGTGCTGGCTTCGGTGGCCAAGGCGGCTTCGGTGGTCAA	LN:i:80	RC:i:4963
+S	886	AGGCGGCTTCGGTGGTCAAGGTGGCTTCGGTGGTC	LN:i:35	RC:i:2080
+L	781	-	106	+	21M
+L	781	+	512	-	21M
+L	781	+	886	+	21M
+L	885	+	781	+	21M
+```
 
 ### Save entire graph to FASTA (both positive and negative nodes)
 
