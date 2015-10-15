@@ -37,3 +37,11 @@ This action can be completed using Ctrl+M (⌘+M on Mac).
 This action will look through the entire graph and merge any nodes that can be merged.  It is particularly useful for Trinity.fasta graphs, where long linear strings of nodes are common.  Performing 'Merge all possible nodes' on such a graph can greatly simplify it.
 
 This action can be completed using Shift+Ctrl+M (Shift+⌘+M on Mac).
+
+### Change node name
+
+If only one node is selected, you may use this action to rename the node.  Node names cannot contain spaces, tabs, newlines or commas, and you cannot use a name that is already used by a node in the graph.
+
+### Change node read depth
+
+If one or more nodes are selected, you may use this action to adjust their read depth.
