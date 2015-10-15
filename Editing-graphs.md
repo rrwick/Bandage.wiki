@@ -2,6 +2,8 @@ This page describes the various ways that a user can alter a graph using Bandage
 
 None of these actions will alter an assembly graph file – i.e. unwanted edits can always be undone by reloading the graph from file.  If you wish to save your edited graph, Bandage can output to GFA files (see [[Output]]).
 
+Also note that many of these actions will change the graph sufficiently to invalidate a [[BLAST search|BLAST searches]] you may have conducted in Bandage.  You may therefore find your BLAST results disappear after a graph edit and BLAST searches must be redone.
+
 ### Hide selected nodes
 
 This action will remove the selected nodes from the visualisation, but not from the actual graph.  Any edges connected to the hidden nodes will also be hidden.  However, you cannot hide only edges – i.e. if both of an edge's nodes are shown in the graph, the edge will always be shown.
