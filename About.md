@@ -17,7 +17,7 @@ Twitter: [@rrwick](https://twitter.com/rrwick)
 
 ### Citation
 
-If you use Bandage in your research, please cite the following publication: [Wick R.R., Schultz M.B., Zobel J. & Holt K.E. (2015), Bandage: interactive visualization of _de novo_ genome assemblies, _Bioinformatics_.](http://bioinformatics.oxfordjournals.org/content/early/2015/07/11/bioinformatics.btv383)
+If you use Bandage in your research, please cite the following publication: [Wick R.R., Schultz M.B., Zobel J. & Holt K.E. (2015), Bandage: interactive visualization of _de novo_ genome assemblies, _Bioinformatics_, 31(20), 3350-3352.](http://bioinformatics.oxfordjournals.org/content/31/20/3350)
 
 ### Acknowledgements
 
