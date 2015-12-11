@@ -115,3 +115,11 @@ Bandage reduce takes an input graph and saves a reduced subgraph using the graph
 If a graph scope is not specified, then the 'entire' scope will be used, in which case this will simply convert the input graph to GFA format.
 
 Usage: `Bandage reduce <inputgraph> <outputgraph> [options]`
+
+##### Examples:
+* Create a reduced graph containing only high read depth nodes:
+  * `Bandage reduce graph.fastg high_depth_graph.gfa --scope depthrange --mindepth 100.0 --maxdepth 1000000`
+* Create a reduced graph containing only nodes around a gene of interest:
+  * `Bandage reduce graph.fastg high_depth_graph.gfa --scope aroundblast --distance 5 --query gene.fasta`
+* Convert a FASTG graph to GFA:
+  * `Bandage reduce graph.fastg graph.gfa`
