@@ -1,6 +1,6 @@
 Bandage can be run from the command line with this usage: `Bandage <command> [options]`
 
-Type `Bandage --help` to see general help and `Bandage <command> --help` to see help for that particular command. The `--helpall` option will show all possible Bandage settings that can be specified on the command line.
+Type `Bandage --help` to see general help (which lists possible commands) and `Bandage <command> --help` to see help for that particular command. The `--helpall` option will show all possible Bandage settings that can be specified on the command line.
 
 ### Operating systems
 
