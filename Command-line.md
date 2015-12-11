@@ -106,8 +106,6 @@ Bandage querypaths searches for queries in the graph using BLAST and outputs the
 
 Usage: `Bandage querypaths <graph> <queries> <output_prefix> [options]`
 
-
-
 ### Bandage reduce
 
 Bandage reduce takes an input graph and saves a reduced subgraph using the graph scope settings. The saved graph will be in GFA format.
