@@ -10,7 +10,7 @@ Command line usage on Linux is straightforward. Either run Bandage from a partic
 
 ##### Mac
 
-Bandage for Mac is packaged as an application bundle which is actually a directory. To run Bandage via the command line, you must call the executable that is contained in the bundle: `<path>/Bandage.app/Contents/MacOS/Bandage`
+Bandage for Mac is packaged as an application bundle which is actually a directory. To run Bandage via the command line, you must call the executable that is contained in the bundle: `Bandage.app/Contents/MacOS/Bandage`
 
 ##### Windows
 
@@ -22,7 +22,7 @@ Usage: `Bandage [options]`
 
 If Bandage is loaded from the command line without any particular command, it will simply launch the Bandage GUI.  You can use command line options to adjust Bandage's settings.
 
-Examples:
+##### Examples:
 * Load Bandage with default settings:
   * `Bandage`
 * Load Bandage and set edges to be wider and dark red:
@@ -37,7 +37,7 @@ Usage: `Bandage load <graph> [options]`
 
 When the load command is used, Bandage will load a graph immediately after opening.  The `--draw` option will make Bandage draw the graph after loading it.
 
-Examples:
+##### Examples:
 * Load a graph but do not draw it:
   * `Bandage load graph.fastg`
 * Load a graph and draw the entire graph:
@@ -49,8 +49,6 @@ Examples:
 
 
 ### Bandage info
-
-Usage: `Bandage info <graphfile>`
 
 Bandage info takes a graph file as input and outputs the following statistics
 about the graph:
@@ -68,7 +66,9 @@ about the graph:
 * Upper quartile node: The median node length for the longer half of the nodes.
 * Longest node: The length of the longest node in the graph.
 
-Example output:
+Usage: `Bandage info <graph>`
+
+##### Example output:
 ```
 Node count:               561
 Edge count:               734
@@ -87,14 +87,32 @@ Longest node (bp):        205425
 
 ### Bandage image
 
-Usage: `Bandage image <graphfile> <outputfile> [options]`
+Bandage image will generate an image file of the graph visualisation without opening the GUI.
 
-When the image command is used, Bandage will generate an image file without ever creating a GUI window.
+Usage: `Bandage image <graph> <outputfile> [options]`
 
-Examples:
+##### Examples:
 * Create a jpg image of the graph:
   * `Bandage image graph.fastg image.jpg`
 * Create an svg image of the graph with uniform node colours:
   * `Bandage image graph.fastg image.svg --colour uniform`
 * Create a png image of the region(s) of the graph surrounding BLAST hits:
   * `Bandage image graph.fastg image.png --query genes.fasta --scope aroundblast --distance 3`
+
+
+### Bandage querypaths
+
+Bandage querypaths searches for queries in the graph using BLAST and outputs the results to file.
+
+Usage: `Bandage querypaths <graph> <queries> <output_prefix> [options]`
+
+
+
+### Bandage reduce
+
+Bandage reduce takes an input graph and saves a reduced subgraph using the graph scope settings. The saved graph will be in GFA format.
+
+If a graph scope is not specified, then the 'entire' scope will be used, in which case this will simply convert the input graph to GFA format.
+
+Usage: `Bandage reduce <inputgraph> <outputgraph> [options]`
+
