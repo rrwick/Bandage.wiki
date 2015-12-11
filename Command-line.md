@@ -102,7 +102,7 @@ Usage: `Bandage image <graph> <outputfile> [options]`
 
 ### Bandage querypaths
 
-Bandage querypaths searches for queries in the graph using BLAST and outputs the results to file.
+Bandage querypaths searches for queries in the graph using BLAST and outputs the results to a tab-delimited file.
 
 Usage: `Bandage querypaths <graph> <queries> <output_prefix> [options]`
 
@@ -115,4 +115,3 @@ Bandage reduce takes an input graph and saves a reduced subgraph using the graph
 If a graph scope is not specified, then the 'entire' scope will be used, in which case this will simply convert the input graph to GFA format.
 
 Usage: `Bandage reduce <inputgraph> <outputgraph> [options]`
-
