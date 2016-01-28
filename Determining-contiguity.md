@@ -2,7 +2,7 @@ The 'Colour by contiguity' colour scheme allows you to choose a node and then vi
 
 ### Logic
 
-Bandage uses the following logic to determine contiguity: For a node (A) to be contiguous with another node (B) one of the two following statements must be true: one of the edges connected to node A leads unambiguously to node B, across all possible paths. Or the opposite scenario: one of the edges connected to node B leads unambiguously to node A, across all possible paths.
+Bandage uses the following logic to determine contiguity: For a node (A) to be contiguous with another node (B), one of the two following statements must be true: one of the edges connected to node A leads unambiguously to node B across all possible paths; or the opposite scenario: one of the edges connected to node B leads unambiguously to node A across all possible paths.
 
 ### Colours
 
