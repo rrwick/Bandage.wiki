@@ -32,7 +32,7 @@ An equivalent way to look at the concept of contiguity is to consider the possib
 
 ### Search depth
 
-To keep calculation times reasonable, Bandage limits the search depth it uses when performing contiguity determination.  This value (default of 15) can be adjusted in the 'Contiguity colour scheme' section of the Bandage settings.  Larger values can potentially find more distant contiguous nodes, at the cost of additional computation time.
+This is the maximum number of nodes on a search path. To keep calculation times reasonable, Bandage limits the search depth it uses when performing contiguity determination. This value (default of 15) can be adjusted in the 'Contiguity colour scheme' section of the Bandage settings. Larger values can potentially find more distant contiguous nodes, at the cost of additional computation time.
 
 ### Example application: gene context in a metagenome
 
