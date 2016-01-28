@@ -22,7 +22,7 @@ These colours are configurable in the 'Contiguity colour scheme' section of the 
 The above figure shows a graph to illustrate Bandage's contiguity logic. Here are explanations of why particular contiguity statuses are assigned:
 * Node 1 is contiguous with node 5. When leaving node 5 via edge (e), all possible paths encounter node 1.
 * Node 12 is contiguous with node 5. When leaving node 12 via edge (m), all possible paths encounter node 5.
-* Node 2 is possibly contiguous with node 5. When leaving node 5 via edge (e), only some paths encounter node 2. This is also the case for the opposite direction: when leav- ing node 2 via edge (c), only some paths encounter node 5.
+* Node 2 is possibly contiguous with node 5. When leaving node 5 via edge (e), only some paths encounter node 2. This is also the case for the opposite direction: when leaving node 2 via edge (c), only some paths encounter node 5.
 * Node 6 is not contiguous with node 5. There are no paths connecting those two nodes. Note that a path in the assembly graph must enter a node on one end and leave via the
 other. For example, the path 5-4-6 via edges (e) and (f) is not valid.
 
