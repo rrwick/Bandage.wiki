@@ -13,19 +13,19 @@ There are a number of settings to control the saturation, lightness and opacity 
 
 ### Uniform colour
 
-This colour scheme gives nodes predefined colours.
+This colour scheme gives nodes uniform colours.
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/uniform_colours.png" alt="Uniform colour">
 </p>
-The 'Uniform colour scheme' section of Bandage settings allows you to specify the exact colours.  Different colours can be used for positive, negative and 'special' nodes. 'Special' nodes are the user-specified nodes used in the 'Around nodes' scope and nodes with BLAST hits in the 'Around BLAST hits' scope.
+The 'Uniform colour scheme' section of Bandage settings allows you to specify the colours used in this scheme.  Different colours can be used for positive, negative and 'special' nodes. 'Special' nodes are the user-specified nodes used in the 'Around nodes' scope and nodes with BLAST hits in the 'Around BLAST hits' scope.
 
-### Colour by read depth
+### Colour by depth
 
-This colour scheme gives nodes different colours based on their read depth.
+This colour scheme gives nodes different colours based on their depth.
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/colour_by_read_depth.png" alt="Colour by read depth">
 </p>
-Nodes with a low read depth are one colour (default: black), nodes with a high read depth are another colour (default: red) and nodes with intermediate read depths are intermediate colours.  By default, the 'low' and 'high' cutoffs are the first and third quartiles, respectively.  These cutoffs, as well as the colours used, are configurable in the 'Read depth colour scheme' section of Bandage settings.
+Nodes with a low depth are one colour (default: black), nodes with a high depth are another colour (default: red) and nodes with intermediate depths are intermediate colours.  By default, the 'low' and 'high' cutoffs are the first and third quartiles, respectively.  These cutoffs, as well as the colours used, are configurable in the 'Depth colour scheme' section of Bandage settings.
 
 ### BLAST hits (solid)
 
@@ -65,7 +65,7 @@ This colour scheme allows the user to apply any colour to selected nodes.
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/custom_colours.png" alt="Custom colours">
 </p>
-When nodes are selected, a 'Set colour' button is available on the right side of the main Bandage window (in the selection panel).  Clicking this button produces a colour picker where you can choose a node colour.
+When nodes are selected, a 'Set colour' button is available on the right side of the main Bandage window (in the selection panel).  Clicking this button produces a colour picker where you can choose a node colour. If the graph is saved to a GFA file, user-applied custom colours will be saved in the file and automatically applied when the graph is reloaded in Bandage (see [[output|Output]]).
 
 ### Other colours
 
