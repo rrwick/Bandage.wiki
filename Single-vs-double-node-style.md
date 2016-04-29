@@ -21,9 +21,9 @@ Graphs drawn in single style are visually simpler.  They have half the number of
 
 ### Node names
 
-There are two places in Bandage where you can specify nodes either with or without the +/- at the end: when using the 'Around nodes' graph scope and when searching for nodes using 'Find nodes'.  In these cases, when a node name is given without the +/-, it is assumed that you are referring to both nodes in the pair.  For example, if you search for the node named '5', Bandage will find both node '5+' and '5-'.  If you include the +/-, then you refer to only one node in the pair.
+There are two places in Bandage where you can specify nodes either with or without the +/- at the end: when using the 'Around nodes' graph scope and when searching using 'Find nodes'.  In these cases, when a node name is given without the +/-, it is assumed that you are referring to both nodes in the pair.  For example, if you search for the node named '5', Bandage will find both node '5+' and '5-'.  If you include the +/-, then you refer to only one node in the pair.
 
-When specifying an exact path in Bandage, it is necessary to use the +/- in node names.  For this reason, double mode is useful when specifying exact paths.  See [[graph paths|Graph paths]] for more information.
+When specifying an exact path in Bandage, it is necessary to use the +/- in node names.  For this reason, double mode can be useful when specifying exact paths.  See [[graph paths|Graph paths]] for more information.
 
 ### BLAST hits
 
