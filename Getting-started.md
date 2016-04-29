@@ -1,6 +1,6 @@
 ### Installation
 
-Go to either the [Bandage website](http://rrwick.github.io/Bandage/) or the [GitHub releases page](https://github.com/rrwick/Bandage/releases) to download prebuilt 64 bit executables for Mac, Windows or Linux.  The Mac and Windows versions should come with all necessary libraries included and should work on OS X 10.7 or later and Windows 7 or later.
+Go to either the [Bandage website](http://rrwick.github.io/Bandage/) or the [GitHub releases page](https://github.com/rrwick/Bandage/releases) to download pre-built 64 bit executables for Mac, Windows or Linux.  The Mac and Windows versions should come with all necessary libraries included and should work on OS X 10.7 or later and Windows 7 or later.
 
 The Linux version is available in two flavours: dynamically-linked, which does not contain the GUI code, and statically-linked, which does.  The dynamically-linked version is preferable, as it will use native GUI components, but it may be necessary to install the Qt5 package.  The statically-linked version of Bandage has fewer dependencies but uses non-native GUI components.
 
@@ -12,9 +12,7 @@ Many items in Bandage have a help icon next to them: <img src="http://rrwick.git
 
 ### Supported formats
 
-Bandage currently supports loading assembly graphs in the LastGraph format (used by [Velvet](https://www.ebi.ac.uk/~zerbino/velvet/)), the FASTG format (used by [SPAdes](http://bioinf.spbau.ru/spades) and [MEGAHIT](https://github.com/voutcn/megahit)) and the Trinity.fasta format (used by [Trinity](http://trinityrnaseq.github.io/)).  See [[assembler differences|Assembler differences]] for more information.
-
-[GFA](https://github.com/pmelsted/GFA-spec) files can also be loaded, but Bandage support for these files is bare-bones at the moment.
+Bandage currently supports loading assembly graphs in the LastGraph format (used by [Velvet](https://www.ebi.ac.uk/~zerbino/velvet/)), the FASTG format (used by [SPAdes](http://bioinf.spbau.ru/spades) and [MEGAHIT](https://github.com/voutcn/megahit)), the Trinity.fasta format (used by [Trinity](http://trinityrnaseq.github.io/)), the ASQG format (used by [SGA](https://github.com/jts/sga) and [StriDe](https://github.com/ythuang0522/StriDe)), and the [GFA format](https://github.com/pmelsted/GFA-spec/blob/master/GFA-spec.md) (used by [ABySS](https://github.com/bcgsc/abyss) and other programs).  See [[assembler differences|Assembler differences]] for more information.
 
 ### Load a graph
 
@@ -22,7 +20,7 @@ Before you can do anything else in Bandage, you must load an assembly graph.  Do
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/load_graph.png" alt="Load graph">
 </p>
-If you need a graph to examine, a small sample graph is included in the Bandage download zip files.  You can also download a couple of other graphs here:
+If you need a graph to examine, a small sample graph is included in the zip files containing pre-built Bandage binaries.  You can also download a couple of other graphs here:
 * [An _E. coli_ genome assembly from Velvet](http://rrwick.github.io/Bandage/samples/E_coli_LastGraph.zip)
 * [A small mouse transcriptome from Trinity](http://rrwick.github.io/Bandage/samples/Trinity.fasta.zip)
 
