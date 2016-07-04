@@ -13,7 +13,8 @@ For these reasons, it is best to use a reduced [[graph scope|Graph scope]] with 
 
 If you do view large sections (or the entirety) of the graph, consider these suggestions for improving graphical performance:
 * Reduce the 'Graph layout iterations' setting to a minimum to minimise the time spent on laying out the graph, which can be considerable for large graphs.
-* Increasing the 'Base pairs per segment' setting will reduce the number of segments per node.  This can shorten the layout time and improve visualisation performance.
+* Decrease the 'Node length per megabase' setting to make nodes shorter.  This can shorten the layout time and improve visualisation performance.
+* Increase the 'Node segment length' setting to make node shapes simpler and less smooth.
 * The responsiveness of Bandage is largely dependent on the number of nodes visible at once.  Therefore, a zoomed-in view of a large graph (showing only part of the graph) will perform better than a zoomed-out view (showing the whole graph).
 * Drawing text on the graph slows down graphical performance.  It is therefore recommended to turn off labels for large visualisations.
 * Drawing node outlines slows down graphical performance.  Node outlines are off by default (i.e. set to 0.0), so it is recommended to use this default setting for large visualisations.
