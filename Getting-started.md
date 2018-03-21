@@ -12,7 +12,7 @@ Many items in Bandage have a help icon next to them: <img src="http://rrwick.git
 
 ### Supported formats
 
-Bandage currently supports loading assembly graphs in the LastGraph format (used by [Velvet](https://www.ebi.ac.uk/~zerbino/velvet/)), the FASTG format (used by [SPAdes](http://bioinf.spbau.ru/spades) and [MEGAHIT](https://github.com/voutcn/megahit)), the Trinity.fasta format (used by [Trinity](http://trinityrnaseq.github.io/)), the ASQG format (used by [SGA](https://github.com/jts/sga) and [StriDe](https://github.com/ythuang0522/StriDe)), and the [GFA format](https://github.com/pmelsted/GFA-spec/blob/master/GFA-spec.md) (used by [ABySS](https://github.com/bcgsc/abyss) and other programs).  See [[assembler differences|Assembler differences]] for more information.
+Bandage currently supports loading assembly graphs in the LastGraph format (used by [Velvet](https://www.ebi.ac.uk/~zerbino/velvet/)), the FASTG format (used by [SPAdes](http://bioinf.spbau.ru/spades) and [MEGAHIT](https://github.com/voutcn/megahit)), the Trinity.fasta format (used by [Trinity](http://trinityrnaseq.github.io/)), the ASQG format (used by [SGA](https://github.com/jts/sga) and [StriDe](https://github.com/ythuang0522/StriDe)), and the [GFA format](https://github.com/pmelsted/GFA-spec/blob/master/GFA-spec.md) (used by [ABySS](https://github.com/bcgsc/abyss) and other programs). If you are using IDBA, check out [this tool](https://github.com/rrwick/IDBA-to-GFA) for converting an IDBA graph into GFA format. See [[assembler differences|Assembler differences]] for more information.
 
 ### Load a graph
 
