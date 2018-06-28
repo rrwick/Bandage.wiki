@@ -37,3 +37,15 @@ To view the loaded labels, tick the 'CSV data' box in the 'Node labels' section 
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/csv_labels.png" alt="CSV labels on graph">
 </p>
+
+### Colours
+
+CSV files can also include colours, which will set the nodes' custom colours (see [[Colour schemes]]). This is done by using 'Colour' (or 'Color') as one of the CSV headers. You can use any of the [X11 colour names](https://en.wikipedia.org/wiki/X11_color_names) or specify colours as hex codes. For example:
+
+```
+Name,Colour
+A,red
+B,blue
+C,medium aquamarine
+D,#fa8072
+```
