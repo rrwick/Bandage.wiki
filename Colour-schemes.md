@@ -67,7 +67,7 @@ This colour scheme allows the user to apply any colour to selected nodes.
 </p>
 When nodes are selected, a 'Set colour' button is available on the right side of the main Bandage window (in the selection panel).  Clicking this button produces a colour picker where you can choose a node colour. If the graph is saved to a GFA file, user-applied custom colours will be saved in the file and automatically applied when the graph is reloaded in Bandage (see [[output|Output]]).
 
-Custom colours can also be loaded via CSV file (see [[Editing CSV labels]]).
+Custom colours can also be loaded via CSV file (see [[CSV labels]]).
 
 ### Other colours
 
