@@ -3,7 +3,7 @@ Bandage uses [BLAST](http://blast.ncbi.nlm.nih.gov/Blast.cgi) to search for sequ
 ### BLAST installation
 
 Before you can use BLAST in Bandage, it must be installed on the same computer.  NCBI has BLAST installation instructions in the [BLAST Command Line Applications User Manual](http://www.ncbi.nlm.nih.gov/books/NBK279671/).  Alternatively, BLAST can be installed using a package manager, e.g.:
-* `brew install homebrew/science/blast` (using Homebrew on Mac)
+* `brew install blast` (using Homebrew on Mac)
 * `sudo apt-get install ncbi-blast+` (using APT on Ubuntu)
 
 ### BLAST search in Bandage
