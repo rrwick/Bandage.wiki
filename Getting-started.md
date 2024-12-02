@@ -6,7 +6,7 @@ The Linux version is available in two flavours: dynamically-linked, which does n
 
 It is also possible to build Bandage from source – the instructions are in the [Bandage readme](https://github.com/rrwick/Bandage/blob/master/README.md).
 
-### Starting up the applicatoin
+### Starting up the application
 
 Note that, as somewhat unusual on Linux, the Bandage binary starts with a capital "B". So, to start it from the terminal, do the following, taking note of the capital "B":
 
