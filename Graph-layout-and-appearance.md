@@ -3,7 +3,7 @@ The 'Graph layout' section of Bandage settings controls how the nodes are physic
 
 Each displayed node is made up of one or more line segments.  The 'Base pairs per segment' setting controls how many line segments are used for each node.  High values make nodes shorter, and a very high value will result in all nodes being approximately the same size (one line segment).  Low values make nodes longer and result in a tighter relationship between the length of a node's sequence and the node's displayed length.
 
-by default, Bandage will automatically determine an appropriate 'Base pairs per segment' value, but you can switch the setting to 'Manual' to specify a custom value.  Use caution with very low values, which will result in very long nodes and impact Bandage performance.
+By default, Bandage will automatically determine an appropriate 'Base pairs per segment' value, but you can switch the setting to 'Manual' to specify a custom value.  Use caution with very low values, which will result in very long nodes and impact Bandage performance.
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/bp_per_segment.gif" alt="Base pairs per segment">
 </p>
@@ -21,6 +21,7 @@ Antialiasing improves the quality of the image, but at a performance cost.
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/aa.gif" alt="Antialiasing">
 </p>
+
 ### Read depth and node width
 The 'Read depth and node width' section of Bandage settings controls the relationship between a node's read depth and its width.  Nodes with an average read depth will have the width specified by the 'Node width' setting in the main Bandage window.  Nodes with lower read depth will be narrower and nodes with higher read depth will be wider.
 
