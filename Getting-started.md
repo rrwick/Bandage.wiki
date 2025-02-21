@@ -29,6 +29,7 @@ Before you can do anything else in Bandage, you must load an assembly graph.  Do
   <img src="http://rrwick.github.io/Bandage/images/wiki/load_graph.png" alt="Load graph">
 </p>
 If you need a graph to examine, a small sample graph is included in the zip files containing pre-built Bandage binaries.  You can also download a couple of other graphs here:
+
 * [An _E. coli_ genome assembly from Velvet](http://rrwick.github.io/Bandage/samples/E_coli_LastGraph.zip)
 * [A small mouse transcriptome from Trinity](http://rrwick.github.io/Bandage/samples/Trinity.fasta.zip)
 
@@ -52,10 +53,12 @@ Note that on a Mac, the Command key (⌘) is used instead of the Ctrl key in the
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/select_nodes_1.gif" alt="Selecting nodes">
 </p>
+
 * Holding Ctrl while clicking on nodes or edges adds them to or removes them from the selection.
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/select_nodes_2.gif" alt="Selecting nodes">
 </p>
+
 * Click and drag to select large numbers of nodes and edges.
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/select_nodes_3.gif" alt="Selecting nodes">
@@ -67,10 +70,12 @@ Note that on a Mac, the Command key (⌘) is used instead of the Ctrl key in the
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/move_nodes_1.gif" alt="Moving nodes">
 </p>
+
 * Right click and drag on any node to move it one piece at a time. This is useful for fine-tuning the shape of a graph or for rotating short nodes.
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/move_nodes_2.gif" alt="Moving nodes">
 </p>
+
 * Selected nodes are moved in their entirety when dragged. If multiple nodes are selected, they can all be moved together.
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/move_nodes_3.gif" alt="Moving nodes">
@@ -82,10 +87,12 @@ Note that on a Mac, the Command key (⌘) is used instead of the Ctrl key in the
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/zoom.gif" alt="Zoom">
 </p>
+
 * Ctrl+click and drag with the left mouse button to pan the view.
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/pan.gif" alt="Pan">
 </p>
+
 * Ctrl+click and drag with the right mouse button to rotate the view.
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/rotate.gif" alt="Rotate">
