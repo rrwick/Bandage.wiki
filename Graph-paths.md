@@ -5,6 +5,7 @@ In Bandage, a path is a means of specifying a sequence which extends through mul
   <img src="http://rrwick.github.io/Bandage/images/wiki/path_syntax.png" alt="Path syntax">
 </p>
 Note the following:
+
 * The node names must be exact and end with a '+' or '-' (see [[single vs double node style|Single vs double node style]]).
 * Node positions use a 1-based index.  I.e. position 1 is the first base in a node's sequence and the position of a node's last base is equal to the length of its sequence.
 * A path is only valid if the necessary edges exist in the graph to connect the sequences in the specified order.
