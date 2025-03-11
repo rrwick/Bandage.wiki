@@ -50,6 +50,7 @@ In the main Bandage window, there is a drop-down menu where you can select which
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/solid_blast.png" alt="BLAST hits (solid)">
 </p>
+
 * BLAST hits (rainbow): displays each BLAST hit coloured by its position in its query.  This mode is useful when looking at a single query at a time.
 <p align="center">
   <img src="http://rrwick.github.io/Bandage/images/wiki/rainbow_blast.png" alt="BLAST hits (rainbow)">
