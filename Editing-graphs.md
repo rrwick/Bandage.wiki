@@ -18,7 +18,7 @@ This action can be completed using Backspace (Delete on Mac).
 
 ### Remove selection from graph
 
-This action will remove the selected nodes and edges from the graph.  Edges can removed separately from their nodes, disconnecting components in the graph.  However, when a node is removed, all of its edges are also removed.  Also note that nodes and edges are always removed in their complementary pairs – e.g. it is not possible to remove a positive node while leaving its negative counterpart in the graph.
+This action will remove the selected nodes and edges from the graph.  Edges can be removed separately from their nodes, disconnecting components in the graph.  However, when a node is removed, all of its edges are also removed.  Also note that nodes and edges are always removed in their complementary pairs – e.g. it is not possible to remove a positive node while leaving its negative counterpart in the graph.
 
 Unlike using 'Hide selected nodes', the removed components of the graph are permanently gone and cannot be seen by redrawing the graph.  The change in the graph will be reflected in the graph information section of the main Bandage window.  To restore removed components, you must reload the graph file.
 
